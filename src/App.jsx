@@ -1,0 +1,106 @@
+import { Suspense, lazy, useEffect, useRef } from "react";
+import { Announcer } from "./components/layout/Announcer";
+import { SiteFooter } from "./components/layout/SiteFooter";
+import { SiteHeader } from "./components/layout/SiteHeader";
+import { ScrollLink } from "./components/ScrollLink";
+import { AirPage } from "./pages/air/AirPage";
+import { BalancePage } from "./pages/balance/BalancePage";
+import { FirePage } from "./pages/fire/FirePage";
+import { HomePage } from "./pages/home/HomePage";
+import { LifePage } from "./pages/life/LifePage";
+import { ProgressProvider } from "./progress/ProgressProvider";
+import { WaterPage } from "./pages/water/WaterPage";
+import { RouterProvider } from "./router/RouterProvider";
+import { LAB_ROOT, MUSEUM_ROOT, routeElement } from "./router/routes";
+import { useRouter } from "./router/useRouter";
+
+const PAGE_TITLES = {
+  home: "All About UX — Four Elements. One Experience.",
+  air: "Air · UX Psychology — All About UX",
+  water: "Water · UX Laws — All About UX",
+  fire: "Fire · UX Heuristics — All About UX",
+  life: "Life · WCAG Accessibility — All About UX",
+  balance: "Earth Balance Challenge — All About UX",
+};
+
+// Route → page component. Anything unknown falls back to the home page.
+// Heuristics Lab routes ("fire/lab…") all render HeuristicsLabPage, loaded only when visited.
+const HeuristicsLabPage = lazy(() =>
+  import("./pages/fire/lab/HeuristicsLabPage").then((module) => ({
+    default: module.HeuristicsLabPage,
+  })),
+);
+// UX Laws routes ("water/laws…") all render the UX Laws page, loaded only when visited.
+const UxLawsPage = lazy(() =>
+  import("./pages/water/museum/MuseumPage").then((module) => ({
+    default: module.MuseumPage,
+  })),
+);
+const PAGES = {
+  home: HomePage,
+  air: AirPage,
+  water: WaterPage,
+  fire: FirePage,
+  life: LifePage,
+  balance: BalancePage,
+};
+
+function AppShell() {
+  const { route } = useRouter();
+  const mainRef = useRef(null);
+  const isFirstRender = useRef(true);
+  useEffect(() => {
+    // Heuristics Lab and UX Laws pages set their own titles.
+    if (PAGE_TITLES[route]) document.title = PAGE_TITLES[route];
+    if (isFirstRender.current) {
+      isFirstRender.current = false;
+    } else {
+      window.scrollTo({
+        top: 0,
+        behavior: "instant",
+      });
+      mainRef.current?.focus({
+        preventScroll: true,
+      });
+    }
+  }, [route]);
+  const PageComponent = route.startsWith(LAB_ROOT)
+    ? HeuristicsLabPage
+    : route.startsWith(MUSEUM_ROOT)
+      ? UxLawsPage
+      : (PAGES[route] ?? HomePage);
+  const element = routeElement(route);
+  return (
+    <>
+      <ScrollLink className="skip" target="main">
+        Skip to content
+      </ScrollLink>
+      <SiteHeader />
+      <main
+        id="main"
+        ref={mainRef}
+        tabIndex={-1}
+        style={{
+          outline: "none",
+        }}
+        data-element={element === "home" || element === "balance" ? undefined : element}
+      >
+        <Suspense fallback={<div className="wrap band muted">Loading…</div>}>
+          <PageComponent />
+        </Suspense>
+      </main>
+      <SiteFooter />
+      <Announcer />
+    </>
+  );
+}
+
+export function App() {
+  return (
+    <RouterProvider>
+      <ProgressProvider>
+        <AppShell />
+      </ProgressProvider>
+    </RouterProvider>
+  );
+}

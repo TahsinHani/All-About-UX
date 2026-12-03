@@ -1,0 +1,356 @@
+/* Territory pages (Air, Water, Fire, Life, Earth Balance): palette, hero, section nav,
+   method intro, exercise sections and closing. */
+
+/* ---- Palettes: each territory darkens the surfaces toward its element. ---- */
+.territory {
+  --t-bg: var(--earth-900);
+  --t-bg-alt: #0f1512;
+  --text-soft: var(--parchment-dim);
+  --text-faint: var(--parchment-mute);
+  --text-strong: #e2dccb;
+  --text-heading: #e9e2cf;
+  --on-accent: var(--earth-900);
+  --code-text: var(--accent);
+  --code-bg: #070a09;
+  --zone-tint: color-mix(in srgb, var(--accent) 12%, #fff);
+  background: var(--t-bg);
+}
+.territory[data-element="fire"] {
+  --earth-800: #1f120d;
+  --earth-700: #2a1912;
+  --earth-600: #3b241a;
+  --earth-line: #4a2e22;
+  --t-bg: #140b08;
+  --t-bg-alt: #180d09;
+  --text-soft: #d9c9b8;
+  --text-faint: #bfae9c;
+  --text-strong: #e5d6c4;
+  --text-heading: #e8d8c6;
+  --on-accent: #140b08;
+  --code-text: #ffc59e;
+  --code-bg: #0d0705;
+  --zone-tint: #fff2ea;
+}
+.territory[data-element="air"] {
+  --earth-800: #12221d;
+  --earth-700: #1a2e27;
+  --earth-600: #243c33;
+  --earth-line: #2f4a40;
+  --t-bg: #0b1714;
+  --t-bg-alt: #0e1c18;
+  --text-soft: #c4d9d1;
+  --text-faint: #9fb8ae;
+  --text-strong: #d6e7e0;
+  --text-heading: #e1efe9;
+  --on-accent: #0b1714;
+  --code-text: #bdeadb;
+  --code-bg: #07100d;
+  --zone-tint: #eaf7f2;
+}
+.territory[data-element="water"] {
+  --earth-800: #0f1f31;
+  --earth-700: #16293f;
+  --earth-600: #1f3550;
+  --earth-line: #2a4462;
+  --t-bg: #08131f;
+  --t-bg-alt: #0a1726;
+  --text-soft: #c6d6e6;
+  --text-faint: #9db3c9;
+  --text-strong: #d7e3ef;
+  --text-heading: #e2ebf4;
+  --on-accent: #08131f;
+  --code-text: #b6dcf7;
+  --code-bg: #050c14;
+  --zone-tint: #eaf4fc;
+}
+.territory[data-element="life"] {
+  --earth-800: #142012;
+  --earth-700: #1c2b19;
+  --earth-600: #263a22;
+  --earth-line: #33492d;
+  --t-bg: #0b130a;
+  --t-bg-alt: #0e180c;
+  --text-soft: #d0dcc4;
+  --text-faint: #a9b99c;
+  --text-strong: #dde7d3;
+  --text-heading: #e6eedd;
+  --on-accent: #0b130a;
+  --code-text: #cdeaaa;
+  --code-bg: #070c06;
+  --zone-tint: #f0f8e6;
+}
+.territory[data-element="earth"] {
+  --accent: var(--balance);
+  --accent-deep: #8a7637;
+  --earth-800: #1b1a14;
+  --earth-700: #25231a;
+  --earth-600: #333024;
+  --earth-line: #444030;
+  --t-bg: #0f0e0a;
+  --t-bg-alt: #13120d;
+  --text-soft: #d8d1bd;
+  --text-faint: #b3ab95;
+  --text-strong: #e4ddc9;
+  --text-heading: #ece5d3;
+  --on-accent: #0f0e0a;
+  --code-text: #ecdba6;
+  --code-bg: #090806;
+  --zone-tint: #f8f3e3;
+}
+.territory .lede {
+  color: var(--text-soft);
+}
+
+/* ---- Hero ---- */
+.t-hero {
+  isolation: isolate;
+  align-items: center;
+  min-height: min(78vh, 720px);
+  display: grid;
+  position: relative;
+  overflow: hidden;
+}
+.t-art {
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+}
+.t-hero-in {
+  padding-block: 72px 96px;
+}
+.t-hero h1 {
+  max-width: 13ch;
+  margin-bottom: var(--s-5);
+  text-shadow: 0 2px 24px var(--t-bg);
+  font-size: clamp(2.5rem, 1.5rem + 4.2vw, 4.75rem);
+}
+.t-hero .lede {
+  text-shadow: 0 1px 10px var(--t-bg);
+  max-width: 54ch;
+}
+.t-progress {
+  align-items: center;
+  gap: var(--s-4);
+  margin-top: var(--s-6);
+  flex-wrap: wrap;
+  max-width: 520px;
+  display: flex;
+}
+.t-meter {
+  flex: 280px;
+  gap: 8px;
+  display: grid;
+}
+@media (width<=760px) {
+  .t-art {
+    opacity: 0.5;
+  }
+}
+
+/* Fire hero art: sparks and a glowing screen. */
+.spark {
+  transform-box: fill-box;
+  animation: 2.6s ease-out infinite spark;
+}
+@keyframes spark {
+  0% {
+    opacity: 0;
+    transform: translate(0);
+  }
+  10% {
+    opacity: 1;
+  }
+  to {
+    transform: translate(var(--dx), var(--dy));
+    opacity: 0;
+  }
+}
+.fg-hot {
+  animation: 3s ease-in-out infinite hot;
+}
+@keyframes hot {
+  50% {
+    opacity: 0.78;
+  }
+}
+
+/* Shared hero art for Air, Water, Life and Earth: drifting particles. */
+.t-particle {
+  transform-box: fill-box;
+  animation: 9s ease-in-out infinite t-float;
+}
+@keyframes t-float {
+  50% {
+    transform: translate(var(--dx), var(--dy));
+    opacity: 0.35;
+  }
+}
+
+/* ---- Sticky section navigation ---- */
+.t-toc {
+  z-index: 40;
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  border-block: 1px solid var(--earth-line);
+  background: color-mix(in srgb, var(--t-bg) 90%, transparent);
+  position: sticky;
+  top: 69px;
+}
+.t-toc ul {
+  scrollbar-width: none;
+  gap: 4px;
+  margin: 0 auto;
+  padding-block: 6px;
+  list-style: none;
+  display: flex;
+  overflow-x: auto;
+}
+.t-toc li {
+  flex: none;
+}
+.t-toc a {
+  white-space: nowrap;
+  min-height: 44px;
+  font-size: var(--t-sm);
+  color: var(--text-soft);
+  border-radius: 999px;
+  flex: none;
+  align-items: center;
+  padding: 0 14px;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-flex;
+}
+.t-toc a:hover {
+  background: var(--earth-700);
+  color: var(--parchment);
+}
+.t-toc a.done:before {
+  content: "";
+  background: var(--accent);
+  width: 8px;
+  height: 8px;
+  box-shadow: 0 0 8px var(--accent);
+  border-radius: 50%;
+  margin-right: 8px;
+}
+@media (width<=720px) {
+  .t-toc {
+    position: static;
+  }
+}
+
+/* ---- Method intro ---- */
+.method {
+  gap: var(--s-7);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  align-items: start;
+  display: grid;
+}
+.method h2 {
+  margin-bottom: var(--s-4);
+  font-size: var(--t-lg);
+}
+.method-cards {
+  gap: var(--s-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+}
+.method-cards li {
+  padding: 0 0 var(--s-4) var(--s-4);
+  border-left: 2px solid var(--accent);
+  gap: 4px;
+  display: grid;
+}
+.method-cards span {
+  color: var(--text-soft);
+}
+.method .evidence {
+  grid-column: 1/-1;
+  margin: 0;
+}
+@media (width<=860px) {
+  .method {
+    gap: var(--s-5);
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---- Exercise sections ---- */
+.t-sec {
+  border-top: 1px solid var(--earth-line);
+}
+.t-sec:nth-of-type(2n) {
+  background: var(--t-bg-alt);
+}
+.t-head {
+  justify-content: space-between;
+  align-items: end;
+  gap: var(--s-4) var(--s-6);
+  margin-bottom: var(--s-6);
+  flex-wrap: wrap;
+  display: flex;
+}
+.t-head h2 {
+  margin-bottom: var(--s-3);
+}
+.t-head .lede {
+  margin: 0;
+}
+.frag {
+  font-size: var(--t-sm);
+  color: var(--text-faint);
+  border: 1px dashed var(--earth-line);
+  border-radius: 999px;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  padding: 8px 14px;
+  display: inline-flex;
+}
+.frag svg {
+  color: var(--accent);
+}
+.frag.got {
+  color: var(--accent);
+  border-style: solid;
+  border-color: var(--accent);
+}
+
+/* ---- Closing ---- */
+.t-end {
+  text-align: center;
+  justify-items: center;
+  gap: var(--s-4);
+  border-top: 1px solid var(--earth-line);
+  display: grid;
+}
+.t-end svg {
+  color: var(--accent);
+}
+.t-end .lede,
+.t-end p {
+  margin-inline: auto;
+}
+.t-end-links {
+  justify-content: center;
+  gap: var(--s-3);
+  flex-wrap: wrap;
+  display: flex;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spark,
+  .fg-hot,
+  .ba-spin,
+  .t-particle {
+    animation: none !important;
+  }
+  .spark {
+    opacity: 0.5;
+  }
+}

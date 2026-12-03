@@ -1,0 +1,170 @@
+/* Usability audit checklist and report. */
+.audit-top {
+  gap: 8px var(--s-5);
+  margin-bottom: var(--s-5);
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  display: grid;
+}
+.audit-top #audit-hint {
+  grid-column: 1;
+  margin: 0;
+}
+.audit-btns {
+  flex-wrap: wrap;
+  grid-area: 1/2 / span 2;
+  gap: 8px;
+  display: flex;
+}
+@media (width<=760px) {
+  .audit-top {
+    grid-template-columns: 1fr;
+  }
+  .audit-btns {
+    grid-area: auto/1;
+  }
+}
+.field {
+  font-size: var(--t-sm);
+  gap: 6px;
+  font-weight: 600;
+  display: grid;
+}
+.field input,
+.field select,
+.field textarea {
+  border-radius: var(--r-sm);
+  border: 1.5px solid var(--earth-line);
+  min-height: 48px;
+  color: var(--parchment);
+  background: var(--code-bg);
+  padding: 10px 12px;
+  font-size: 16px;
+  font-weight: 400;
+}
+.field input:focus-visible,
+.field select:focus-visible,
+.field textarea:focus-visible {
+  border-color: var(--accent);
+}
+.field.grow {
+  flex: 1;
+}
+.audit-list {
+  margin: 0 0 var(--s-6);
+  gap: var(--s-3);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  padding: 0;
+  list-style: none;
+  display: grid;
+}
+@media (width<=900px) {
+  .audit-list {
+    grid-template-columns: 1fr;
+  }
+}
+.audit-row fieldset {
+  border: 1px solid var(--earth-line);
+  border-radius: var(--r-lg);
+  padding: var(--s-4);
+  background: var(--earth-800);
+  height: 100%;
+  margin: 0;
+}
+.audit-row.pass fieldset {
+  border-color: #3f7a57;
+}
+.audit-row.issue fieldset {
+  border-color: var(--accent);
+}
+.audit-row legend {
+  align-items: center;
+  gap: 10px;
+  padding: 0 6px;
+  font-weight: 700;
+  display: flex;
+}
+.audit-checks {
+  margin: var(--s-2) 0 var(--s-3);
+  color: #cdbca9;
+  padding-left: 1.1em;
+}
+.seg {
+  flex-wrap: wrap;
+  gap: 6px;
+  display: flex;
+}
+.seg label {
+  border: 1.5px solid var(--earth-line);
+  cursor: pointer;
+  min-height: 44px;
+  font-size: var(--t-sm);
+  border-radius: 999px;
+  align-items: center;
+  padding: 0 16px;
+  font-weight: 600;
+  display: inline-flex;
+  position: relative;
+}
+.seg input {
+  opacity: 0;
+  cursor: pointer;
+  margin: 0;
+  position: absolute;
+  inset: 0;
+}
+.seg label:has(input:focus-visible) {
+  box-shadow: var(--focus);
+}
+.seg label.on {
+  background: var(--parchment);
+  color: var(--on-accent);
+  border-color: var(--parchment);
+}
+.audit-issue {
+  gap: var(--s-3);
+  margin-top: var(--s-3);
+  flex-wrap: wrap;
+  display: flex;
+}
+.audit-report {
+  gap: var(--s-3);
+  display: grid;
+}
+.ar-head {
+  justify-content: space-between;
+  align-items: baseline;
+  display: flex;
+}
+.ar-counts {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+  display: grid;
+}
+.ar-counts b {
+  font-family: var(--font-display);
+  color: var(--parchment);
+  font-size: 1.6rem;
+}
+.ar-text {
+  padding: var(--s-4);
+  border: 1px solid var(--earth-line);
+  border-radius: var(--r-md);
+  white-space: pre-wrap;
+  color: var(--text-strong);
+  background: var(--code-bg);
+  max-height: 320px;
+  margin: 0;
+  font:
+    13px/1.6 ui-monospace,
+    SF Mono,
+    Menlo,
+    monospace;
+  overflow: auto;
+}
+.audit-report .btn {
+  justify-self: start;
+}
+.audit-report p {
+  margin: 0;
+}

@@ -1,0 +1,426 @@
+/* Water exercises: Fitts's Law, Hick's Law, Jakob's Law and the Gestalt Explorer. */
+
+/* Range sliders inside .field don't take the text-input box styling. */
+.field input[type="range"] {
+  min-height: 32px;
+  accent-color: var(--accent);
+  background: none;
+  border: 0;
+  padding: 0;
+}
+
+/* --- Fitts's Law --- */
+.fitts {
+  gap: var(--s-4);
+  display: grid;
+}
+.fitts-controls {
+  gap: var(--s-4);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  align-items: end;
+  display: grid;
+}
+.fitts-presets {
+  flex-wrap: wrap;
+  gap: 4px;
+  display: flex;
+}
+.fitts-arena {
+  border: 1px solid var(--earth-line);
+  border-radius: var(--r-lg);
+  background: var(--earth-800);
+  height: 200px;
+  position: relative;
+  overflow: hidden;
+}
+.fitts-arena.armed {
+  border-color: var(--accent);
+}
+.fitts-start,
+.fitts-target {
+  cursor: pointer;
+  border: 0;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+.fitts-start {
+  color: var(--on-accent);
+  background: var(--parchment);
+  border-radius: 50%;
+  width: 64px;
+  height: 64px;
+  font-weight: 800;
+}
+.fitts-start:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.fitts-target {
+  background: var(--accent);
+  border-radius: 50%;
+  transition:
+    width var(--dur-2) var(--ease),
+    height var(--dur-2) var(--ease),
+    left var(--dur-2) var(--ease);
+}
+.fitts-arena:not(.armed) .fitts-target {
+  opacity: 0.45;
+}
+.fitts-results {
+  gap: var(--s-5);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  align-items: start;
+  display: grid;
+}
+.fitts-results > div {
+  gap: var(--s-2);
+  display: grid;
+}
+.fitts-chart {
+  border: 1px solid var(--earth-line);
+  border-radius: var(--r-md);
+  background: var(--earth-800);
+  width: 100%;
+  height: auto;
+}
+.fitts-chart text {
+  fill: var(--text-faint);
+  font-size: 11px;
+}
+.fitts-chart .axis {
+  stroke: var(--earth-line);
+}
+.fitts-chart .fit {
+  stroke: var(--parchment);
+  stroke-dasharray: 5 5;
+  stroke-width: 1.5;
+}
+.fitts-chart .dot {
+  fill: var(--accent);
+  fill-opacity: 0.8;
+}
+
+/* --- Hick's Law --- */
+.hick {
+  gap: var(--s-6);
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  align-items: start;
+  display: grid;
+}
+.hick-stage {
+  gap: var(--s-3);
+  min-height: 260px;
+  display: grid;
+  align-content: start;
+}
+.hick-ask {
+  font-family: var(--font-display);
+  font-size: var(--t-lg);
+  margin: 0;
+}
+.hick-ask b {
+  color: var(--accent);
+}
+.hick-grid {
+  gap: 8px;
+  grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
+  display: grid;
+}
+.hick-grid .choice {
+  text-align: center;
+  min-height: 44px;
+  padding: 8px;
+}
+.hick-results {
+  gap: var(--s-2);
+  display: grid;
+}
+.hick-table {
+  border-collapse: collapse;
+  width: 100%;
+}
+.hick-table caption {
+  text-align: left;
+  padding-bottom: 6px;
+}
+.hick-table th,
+.hick-table td {
+  border-bottom: 1px solid var(--earth-line);
+  text-align: left;
+  padding: 8px 6px;
+  font-size: var(--t-sm);
+}
+.hick-table tr.now th {
+  color: var(--accent);
+}
+.hick-bar {
+  background: var(--earth-600);
+  vertical-align: middle;
+  border-radius: 4px;
+  width: 70px;
+  height: 6px;
+  margin-right: 8px;
+  display: inline-block;
+  overflow: hidden;
+}
+.hick-bar span {
+  background: var(--accent);
+  height: 100%;
+  transition: width var(--dur-3) var(--ease);
+  display: block;
+}
+
+/* --- Jakob's Law --- */
+.jakob {
+  gap: var(--s-4);
+  display: grid;
+}
+.jakob-top {
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-2) var(--s-5);
+  display: flex;
+}
+.jakob-top p {
+  margin: 0;
+}
+.jakob-ask {
+  font-family: var(--font-display);
+  font-size: var(--t-lg);
+}
+.jakob-shop {
+  transition: opacity var(--dur-2);
+}
+.jakob-shop.waiting {
+  opacity: 0.35;
+  filter: blur(3px);
+}
+.jk-mock {
+  gap: 14px;
+  min-height: 280px;
+  display: grid;
+  position: relative;
+  overflow: hidden;
+}
+.jk-b {
+  color: #2a2622;
+  font: inherit;
+  cursor: pointer;
+  background: none;
+  border: 0;
+  border-radius: 6px;
+  padding: 6px 8px;
+  font-size: 14px;
+}
+.jk-b:hover {
+  background: #0000000f;
+}
+.jk-b:focus-visible {
+  outline: 3px solid #2b4cc4;
+}
+.jk-head {
+  border-bottom: 1px solid #e3ddd4;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  padding-bottom: 10px;
+  display: flex;
+}
+.jk-head.novel {
+  justify-content: space-between;
+}
+.jk-logo {
+  letter-spacing: 0.02em;
+  font-size: 18px;
+  font-weight: 800;
+}
+.jk-nav {
+  gap: 2px;
+  display: flex;
+}
+.jk-head:not(.novel) .jk-nav {
+  flex: 1;
+}
+.jk-search {
+  color: #6a645c;
+  border: 1px solid #cfc8bd;
+  border-radius: 999px;
+  min-width: 130px;
+  text-align: left;
+}
+.jk-grid {
+  gap: 12px;
+  grid-template-columns: repeat(3, 1fr);
+  display: grid;
+}
+.jk-card {
+  color: #4a4540;
+  gap: 6px;
+  font-size: 13px;
+  display: grid;
+}
+.jk-card i {
+  aspect-ratio: 4/3;
+  background: #e8e2d8;
+  border-radius: 8px;
+}
+.jk-foot {
+  border-top: 1px solid #e3ddd4;
+  gap: 4px;
+  padding-top: 8px;
+  display: flex;
+}
+.jk-float {
+  color: #fff;
+  background: #2a2622;
+  border-radius: 999px;
+  padding: 8px 14px;
+  position: absolute;
+  bottom: 56px;
+  left: 16px;
+}
+.jk-float:hover {
+  background: #444;
+}
+.jk-pop {
+  background: #fff;
+  border-radius: 14px;
+  gap: 10px;
+  width: min(300px, 80%);
+  padding: 24px 20px 16px;
+  display: grid;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow:
+    0 0 0 100vmax #0006,
+    0 18px 40px -12px #000a;
+}
+.jk-x {
+  font-size: 16px;
+  position: absolute;
+  top: 6px;
+  right: 6px;
+}
+.jk-pop .m-btn {
+  color: #fff;
+}
+.jk-pop .m-btn:hover {
+  background: #2b4cc4;
+}
+.jk-later {
+  color: #9a948b;
+  justify-self: start;
+  padding: 2px 4px;
+  font-size: 11px;
+}
+.jakob-results {
+  gap: var(--s-4);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  display: grid;
+}
+.jakob-stat {
+  border: 1px solid var(--earth-line);
+  border-radius: var(--r-md);
+  background: var(--earth-800);
+  gap: 2px;
+  padding: var(--s-4);
+  display: grid;
+}
+.jakob-stat b {
+  font-family: var(--font-display);
+  font-size: var(--t-lg);
+  color: var(--accent);
+}
+
+/* --- Gestalt Explorer --- */
+.gestalt {
+  gap: var(--s-6);
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: start;
+  display: grid;
+}
+.gestalt-stage {
+  gap: var(--s-3);
+  display: grid;
+}
+.gestalt-modes {
+  gap: 8px;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  display: grid;
+}
+.gestalt-modes .choice {
+  text-align: center;
+  min-height: 44px;
+  padding: 8px 10px;
+  position: relative;
+}
+.gs-tick {
+  color: var(--accent);
+  font-size: 12px;
+  position: absolute;
+  top: 2px;
+  right: 6px;
+}
+.gestalt-canvas {
+  border: 1px solid var(--earth-line);
+  border-radius: var(--r-lg);
+  background: var(--earth-800);
+  touch-action: none;
+  width: 100%;
+  height: auto;
+}
+.gs-region rect {
+  fill: color-mix(in srgb, var(--accent) 8%, transparent);
+  stroke: var(--accent);
+  stroke-opacity: 0.6;
+  stroke-width: 1.5;
+}
+.gs-shape {
+  fill: var(--accent);
+  cursor: grab;
+  transition: transform var(--dur-2) var(--ease);
+}
+.gs-shape.tint {
+  fill: var(--parchment-dim);
+}
+.gs-shape.drag {
+  cursor: grabbing;
+  transition: none;
+}
+.gs-shape:focus {
+  outline: none;
+}
+.gs-shape:focus-visible > * {
+  stroke: var(--parchment);
+  stroke-width: 3;
+}
+.gestalt-side {
+  gap: var(--s-3);
+  display: grid;
+}
+.gestalt-side .panel p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 860px) {
+  .fitts-results,
+  .hick,
+  .gestalt {
+    grid-template-columns: 1fr;
+  }
+  .jk-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gs-shape,
+  .fitts-target {
+    transition: none;
+  }
+}
+.hick-stage .btn {
+  justify-self: start;
+}

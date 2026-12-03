@@ -1,0 +1,66 @@
+/* Design tokens: colours, type scale, spacing, radii, motion, element accents. */
+:root {
+  --earth-900: #0c110f;
+  --earth-800: #121a16;
+  --earth-700: #1a2620;
+  --earth-600: #26362e;
+  --earth-line: #34483d;
+  --parchment: #ece5d3;
+  --parchment-dim: #b9b4a3;
+  --parchment-mute: #8f8c7e;
+  --air: #9fdcc8;
+  --air-deep: #2f7f6b;
+  --water: #6cc0f5;
+  --water-deep: #1f6fae;
+  --fire: #ff7a45;
+  --fire-deep: #c2401c;
+  --life: #a3d977;
+  --life-deep: #4f8a2b;
+  --balance: #d9c27a;
+  --font-display: "Fraunces", "Iowan Old Style", Georgia, serif;
+  --font-body: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --t-xs: 0.8125rem;
+  --t-sm: 0.9375rem;
+  --t-md: 1.0625rem;
+  --t-lg: clamp(1.375rem, 1.1rem + 1vw, 1.75rem);
+  --t-xl: clamp(2rem, 1.4rem + 2.4vw, 3.25rem);
+  --t-hero: clamp(2.75rem, 1.6rem + 5vw, 5.5rem);
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 64px;
+  --s-9: 96px;
+  --gutter: max(5vw, 16px);
+  --page-max: 1920px;
+  --max: 1440px;
+  --r-sm: 6px;
+  --r-md: 12px;
+  --r-lg: 20px;
+  --focus: 0 0 0 3px var(--earth-900), 0 0 0 6px var(--parchment);
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --dur-1: 0.16s;
+  --dur-2: 0.32s;
+  --dur-3: 0.7s;
+  --accent: var(--balance);
+  --accent-deep: #8a7637;
+}
+[data-element="air"] {
+  --accent: var(--air);
+  --accent-deep: var(--air-deep);
+}
+[data-element="water"] {
+  --accent: var(--water);
+  --accent-deep: var(--water-deep);
+}
+[data-element="fire"] {
+  --accent: var(--fire);
+  --accent-deep: var(--fire-deep);
+}
+[data-element="life"] {
+  --accent: var(--life);
+  --accent-deep: var(--life-deep);
+}

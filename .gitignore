@@ -1,0 +1,5 @@
+node_modules/
+dist/
+
+# Backup of the old minified build; not part of the site.
+_original-build/

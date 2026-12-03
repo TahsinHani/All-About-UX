@@ -1,0 +1,51 @@
+/* Site footer. */
+.foot {
+  border-top: 1px solid var(--earth-line);
+  padding-block: var(--s-8) var(--s-7);
+  background: var(--earth-900);
+}
+.foot-in {
+  gap: var(--s-6);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  display: grid;
+}
+.foot-brand {
+  font-family: var(--font-display);
+  color: var(--balance);
+  align-items: center;
+  gap: 10px;
+  font-size: 1.2rem;
+  display: flex;
+}
+.foot-h {
+  font-family: var(--font-body);
+  font-size: var(--t-sm);
+  margin-bottom: var(--s-3);
+  color: var(--parchment);
+  font-weight: 700;
+}
+.foot-src {
+  gap: 2px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+}
+.foot-src a {
+  color: var(--parchment-dim);
+  padding: 6px 0;
+  display: inline-block;
+}
+.foot-src a:hover {
+  color: var(--parchment);
+}
+.confirm {
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  display: flex;
+}
+.confirm p {
+  width: 100%;
+  margin: 0;
+}

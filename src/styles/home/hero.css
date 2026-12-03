@@ -1,0 +1,124 @@
+/* Home: opening hero and its animated art. */
+.opening {
+  isolation: isolate;
+  align-items: center;
+  min-height: min(92vh, 900px);
+  display: grid;
+  position: relative;
+  overflow: hidden;
+}
+.opening:after {
+  content: "";
+  background: linear-gradient(transparent, var(--earth-900));
+  z-index: -1;
+  pointer-events: none;
+  height: 120px;
+  position: absolute;
+  inset: auto 0 0;
+}
+.opening-art {
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+}
+.opening-in {
+  text-align: center;
+  justify-items: center;
+  padding-block: 72px 140px;
+  display: grid;
+}
+.eyebrow {
+  font-family: var(--font-display);
+  color: var(--balance);
+  margin-bottom: var(--s-5);
+  align-items: center;
+  gap: 10px;
+  font-size: 1.25rem;
+  display: flex;
+}
+.opening h1 {
+  max-width: 16ch;
+  text-shadow: 0 2px 30px var(--earth-900);
+  font-size: clamp(2.75rem, 1.4rem + 4.6vw, 5.25rem);
+}
+.opening .lede {
+  margin: var(--s-5) auto var(--s-6);
+  text-align: center;
+  color: var(--parchment);
+  text-shadow: 0 1px 12px var(--earth-900);
+}
+.cta-row {
+  gap: var(--s-3);
+  flex-wrap: wrap;
+  justify-content: center;
+  display: flex;
+}
+.element-strip {
+  margin: var(--s-8) 0 0;
+  justify-content: center;
+  gap: var(--s-2) 32px;
+  flex-wrap: wrap;
+  padding: 0;
+  list-style: none;
+  display: flex;
+}
+.element-strip li {
+  font-size: var(--t-sm);
+  color: var(--parchment-dim);
+  align-items: center;
+  gap: 8px;
+  display: flex;
+}
+.element-strip svg {
+  color: var(--accent);
+}
+.element-strip b {
+  color: var(--accent);
+  font-size: 1.0625rem;
+  font-weight: 700;
+}
+.stream {
+  stroke-dasharray: 6 10;
+  animation: 7s linear infinite flow;
+}
+.stream.s2 {
+  animation-duration: 9s;
+}
+.stream.s3 {
+  animation-duration: 6s;
+}
+.stream.s4 {
+  animation-duration: 11s;
+}
+@keyframes flow {
+  to {
+    stroke-dashoffset: -160px;
+  }
+}
+.ember {
+  transform-box: fill-box;
+  animation: 6s ease-in infinite rise;
+}
+@keyframes rise {
+  0% {
+    opacity: 0;
+    transform: translateY(0);
+  }
+  15% {
+    opacity: 0.9;
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-220px);
+  }
+}
+.twinkle {
+  animation: 4s ease-in-out infinite twinkle;
+}
+@keyframes twinkle {
+  50% {
+    opacity: 0.15;
+  }
+}

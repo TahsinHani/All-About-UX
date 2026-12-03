@@ -1,0 +1,46 @@
+/* Earth Balance Challenge: the scenario quiz beside a live Earth globe. */
+.balance-ex {
+  gap: var(--s-6);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 340px);
+  align-items: start;
+  display: grid;
+}
+.balance-globe {
+  gap: var(--s-3);
+  display: grid;
+  position: sticky;
+  top: 140px;
+}
+.balance-earth {
+  width: 100%;
+  height: auto;
+}
+.balance-legend {
+  font-size: var(--t-sm);
+  grid-template-columns: 1fr 1fr;
+  gap: 6px 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+}
+.balance-legend li {
+  align-items: center;
+  gap: 8px;
+  display: flex;
+}
+.bl-dot {
+  background: var(--accent);
+  border-radius: 50%;
+  width: 10px;
+  height: 10px;
+}
+@media (max-width: 900px) {
+  .balance-ex {
+    grid-template-columns: 1fr;
+  }
+  .balance-globe {
+    width: min(100%, 320px);
+    position: static;
+  }
+}

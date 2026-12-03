@@ -1,0 +1,201 @@
+// The UX laws shown in Water's codex.
+// `kind` says how strong the evidence is, so the page never oversells a rule of thumb.
+export const UX_LAWS = [
+  {
+    name: "Fitts’s Law",
+    short: "The time to reach a target depends on its distance and size.",
+    what: "Movement time grows with the distance to a target and shrinks as the target gets bigger. In the common Shannon form: MT = a + b · log₂(D / W + 1).",
+    why: "Small, far-away targets are slow to hit and easy to miss. That matters most for frequent and important actions — and on touch screens.",
+    seen: "Large primary buttons, full-width mobile buttons, menus at screen edges (which act as infinitely deep targets).",
+    apply: [
+      "Make frequent and important targets big.",
+      "Put related actions close to where attention already is.",
+      "Leave space between destructive and common actions.",
+    ],
+    mistakes: [
+      "Tiny tap targets: WCAG 2.2 asks for at least 24 × 24 CSS px (AA).",
+      "Making a dangerous action the easiest target to hit.",
+    ],
+    kind: "Empirical law — Fitts (1954), reformulated by MacKenzie (1992). Very well replicated for pointing.",
+  },
+  {
+    name: "Hick’s Law",
+    short:
+      "Decision time grows with the number of choices — logarithmically, when choices are familiar.",
+    what: "Hick (1952) and Hyman (1953) found reaction time rises with the logarithm of the number of equally likely choices: RT = a + b · log₂(n + 1).",
+    why: "More options mean slower decisions. But the law describes simple, familiar choices; unfamiliar options that must be read are closer to a linear search.",
+    seen: "Short onboarding choices, progressive disclosure in settings, a single recommended plan.",
+    apply: [
+      "Cut options that don’t earn their place.",
+      "Group and order long lists so people can skip whole groups.",
+      "Recommend a default when one option suits most people.",
+    ],
+    mistakes: [
+      "Hiding essential options behind “More” to make a screen look simpler.",
+      "Applying the log formula to menus people have to read — reading is slower.",
+    ],
+    kind: "Empirical law from reaction-time experiments. Its direct application to complex menus is a simplification.",
+  },
+  {
+    name: "Jakob’s Law",
+    short:
+      "People spend most of their time on other sites, so they expect yours to work the same way.",
+    what: "Coined by Jakob Nielsen (2000): users transfer expectations from familiar products to yours.",
+    why: "Familiar patterns need no learning. Novel ones cost time and cause errors, so they need to be clearly better to be worth it.",
+    seen: "Logo top-left links home, cart top-right, search with a magnifier icon, underlined links.",
+    apply: [
+      "Use established patterns for common tasks.",
+      "Innovate where it creates real value — then test it.",
+      "When changing a familiar pattern, let people keep the old one for a while.",
+    ],
+    mistakes: [
+      "Reinventing navigation to look distinctive.",
+      "Copying a pattern from a product your users don’t actually use.",
+    ],
+    kind: "Design principle (Nielsen, 2000) based on observation — not an experimental law.",
+  },
+  {
+    name: "Miller’s Law — and its limits",
+    short: "Short-term memory holds only a few chunks. It is not a rule about menu length.",
+    what: "Miller (1956) observed people could hold about “seven, plus or minus two” items in short-term memory. Later work (Cowan, 2001) puts the real limit nearer four chunks.",
+    why: "Anything people must remember — codes, steps, previous answers — should be minimised or chunked. Anything they can see doesn’t need remembering.",
+    seen: "Phone numbers split into groups, card numbers in blocks of four, short verification codes.",
+    apply: [
+      "Chunk long strings.",
+      "Keep information visible instead of relying on memory.",
+      "Break long tasks into steps with a visible summary.",
+    ],
+    mistakes: [
+      "Limiting navigation to seven items “because of Miller”.",
+      "Treating 7 ± 2 as a precise number — Miller himself was half-joking.",
+    ],
+    kind: "Research finding, often misapplied. Miller wrote about memory span, not interface design.",
+  },
+  {
+    name: "Doherty Threshold",
+    short: "Productivity soars when a computer responds in under about 400 ms.",
+    what: "Doherty and Thadani (IBM, 1982) found that when system response time fell below about 400 ms, people worked faster and stayed engaged.",
+    why: "Waiting breaks flow. When responses feel instant, people stay focused; when they don’t, show progress immediately.",
+    seen: "Optimistic UI (a like appears instantly), skeleton screens, instant search results.",
+    apply: [
+      "Respond to every action at once, even if work continues in the background.",
+      "Show a skeleton or progress for anything slower.",
+      "Measure real response times on real devices.",
+    ],
+    mistakes: [
+      "Spinners with no sense of how long.",
+      "Fake delays to look “thorough” without a real reason.",
+    ],
+    kind: "Industry research (IBM, 1982). Supported by later work on response-time limits (Nielsen: 0.1 s / 1 s / 10 s).",
+  },
+  {
+    name: "Tesler’s Law",
+    short: "Every system has complexity that can’t be removed — only moved.",
+    what: "Larry Tesler’s law of conservation of complexity: someone has to deal with a task’s inherent complexity — either the system or the user.",
+    why: "Every simplification moves work somewhere. Good design moves it into the system, so people don’t carry it.",
+    seen: "Address lookup from a postcode, automatic time zones, smart defaults.",
+    apply: [
+      "Ask who should carry the complexity — usually the product.",
+      "Automate what can be inferred safely.",
+      "Keep control for cases the system can’t guess.",
+    ],
+    mistakes: [
+      "Over-simplifying until experts can’t do their job.",
+      "Hiding complexity so well that people can’t recover when automation is wrong.",
+    ],
+    kind: "Design principle from practice (Tesler, 1980s) — a way of thinking, not an experimental result.",
+  },
+  {
+    name: "Law of Proximity",
+    short: "Things close together are seen as a group.",
+    what: "A Gestalt principle: spacing alone creates grouping, before any reading happens.",
+    why: "If spacing doesn’t match how things relate, people pair the wrong label with the wrong field or misread a layout.",
+    seen: "Form labels placed tight to their fields, sections separated by space, card layouts.",
+    apply: [
+      "Space within a group should be smaller than space between groups.",
+      "Use spacing before borders and lines.",
+    ],
+    mistakes: ["Even spacing everywhere, which erases structure."],
+    kind: "Perceptual principle from Gestalt psychology (Wertheimer, 1923). Robustly demonstrated.",
+  },
+  {
+    name: "Law of Similarity",
+    short: "Things that look alike are seen as related.",
+    what: "A Gestalt principle: shared colour, shape or size makes elements read as one group or one kind.",
+    why: "Consistent styling teaches people what is clickable and what belongs together. Inconsistent styling teaches the wrong things.",
+    seen: "All links one colour, all primary buttons one style, tags styled alike.",
+    apply: [
+      "Give things that behave alike one appearance.",
+      "Make different things look different.",
+    ],
+    mistakes: ["Styling non-clickable text like links."],
+    kind: "Perceptual principle from Gestalt psychology. Robustly demonstrated.",
+  },
+  {
+    name: "Law of Prägnanz",
+    short: "People see complex images in their simplest possible form.",
+    what: "Also called the law of simplicity or good figure: the mind prefers the simplest, most stable interpretation of what it sees.",
+    why: "Simple shapes and layouts are recognised faster and remembered better. Complex visuals take effort to decode.",
+    seen: "Simple icons, the Olympic rings read as five circles, clear page structures.",
+    apply: [
+      "Prefer simple, regular shapes for icons and layouts.",
+      "Remove visual noise that suggests extra structure.",
+    ],
+    mistakes: ["Overly detailed icons that blur at small sizes."],
+    kind: "Gestalt principle. Descriptive rather than precisely measurable.",
+  },
+  {
+    name: "Serial Position Effect",
+    short: "People remember the first and last items in a list best.",
+    what: "Ebbinghaus described it; Murdock (1962) measured it: recall is best for the start (primacy) and end (recency) of a list.",
+    why: "Placement changes what people remember and choose. Important items get lost in the middle.",
+    seen: "Key navigation items placed first and last, important actions at the end of a tab bar.",
+    apply: [
+      "Put the most important items at the start and end.",
+      "Keep long lists scannable with grouping, not just order.",
+    ],
+    mistakes: ["Burying the main action in the middle of a long row."],
+    kind: "Memory research finding (Murdock, 1962). Well replicated for recall of lists.",
+  },
+  {
+    name: "Peak–End Rule",
+    short: "People judge an experience by its most intense moment and its end.",
+    what: "Kahneman and colleagues (1993) found people’s memory of an experience is shaped mostly by its peak and its end, not its average or length.",
+    why: "A painful peak or a frustrating ending colours the whole memory. A strong, positive end can redeem a hard journey.",
+    seen: "A clear, friendly confirmation after payment; a celebration at the end of onboarding.",
+    apply: [
+      "Find and fix the worst moment in a journey first.",
+      "Design the ending deliberately: clear confirmation and next steps.",
+    ],
+    mistakes: [
+      "A delightful end that hides an unresolved problem — people still remember the pain.",
+    ],
+    kind: "Behavioural research finding (Kahneman et al., 1993). Well supported, though effects vary.",
+  },
+  {
+    name: "Von Restorff Effect",
+    short: "The item that differs from the rest is the one people remember.",
+    what: "The isolation effect (Von Restorff, 1933): when several similar items are shown, the distinctive one is most likely to be noticed and remembered.",
+    why: "It is how you draw attention to one thing — and why making everything stand out means nothing does.",
+    seen: "One highlighted pricing plan, a single primary button, a badge on new features.",
+    apply: [
+      "Make only the most important element distinct.",
+      "Don’t rely on colour alone to make it differ.",
+    ],
+    mistakes: [
+      "Highlighting several things at once.",
+      "Using it to push an option that isn’t in the user’s interest.",
+    ],
+    kind: "Memory research finding (Von Restorff, 1933). Well replicated.",
+  },
+  {
+    name: "Parkinson’s Law",
+    short: "Work expands to fill the time available for it.",
+    what: "From C. Northcote Parkinson’s 1955 essay: tasks take as long as the time allowed. In UX it is used to argue for shortening tasks so they finish before people expect.",
+    why: "If a task is quicker than people expect, it feels effortless. If it drags, attention drifts and people abandon it.",
+    seen: "Autofill for addresses and payment, one-tap checkout, saved details.",
+    apply: ["Cut steps so tasks end sooner than expected.", "Use autofill and remembered details."],
+    mistakes: ["Artificial deadlines and countdowns to pressure people."],
+    kind: "An observation from a satirical essay — a useful metaphor, not a research finding.",
+  },
+];

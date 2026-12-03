@@ -1,0 +1,23 @@
+/* Home: section heading and atlas layout. */
+.sec-head {
+  margin-bottom: var(--s-7);
+  max-width: 760px;
+}
+.sec-head h2 {
+  margin-bottom: var(--s-4);
+}
+.atlas {
+  gap: var(--s-6);
+  grid-template-columns: minmax(0, 1fr) 360px;
+  align-items: start;
+  display: grid;
+}
+.atlas-map {
+  position: relative;
+}
+.map-svg {
+  border: 1px solid var(--earth-line);
+  border-radius: 28px;
+  width: 100%;
+  height: auto;
+}

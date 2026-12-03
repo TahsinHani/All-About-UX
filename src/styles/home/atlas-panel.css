@@ -1,0 +1,62 @@
+/* Home: atlas side panel. */
+.atlas-panel {
+  border: 1px solid var(--earth-line);
+  border-radius: var(--r-lg);
+  min-height: 420px;
+  padding: var(--s-6) var(--s-5);
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--accent) 9%, var(--earth-800)),
+    var(--earth-800) 50%
+  );
+  transition: background var(--dur-2);
+  position: sticky;
+  top: 100px;
+}
+.atlas-panel h3 {
+  margin-bottom: var(--s-3);
+}
+.atlas-panel h3 .muted {
+  font-size: 0.7em;
+  font-weight: 400;
+}
+.panel-intro {
+  color: var(--parchment-dim);
+}
+.panel-h {
+  font-size: var(--t-sm);
+  margin: var(--s-5) 0 var(--s-3);
+}
+.panel-links {
+  margin: 0 0 var(--s-5);
+  gap: var(--s-3);
+  padding: 0;
+  list-style: none;
+  display: grid;
+}
+.panel-links li {
+  border-left: 2px solid var(--earth-line);
+  gap: 2px;
+  padding-left: 12px;
+  display: grid;
+}
+.pl-pair {
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  display: flex;
+}
+@media (width<=1000px) {
+  .atlas {
+    grid-template-columns: 1fr;
+  }
+  .atlas-panel {
+    min-height: 0;
+    position: static;
+  }
+}
+@media (width<=700px) {
+  .map-svg {
+    border-radius: 16px;
+  }
+}

@@ -1,0 +1,39 @@
+/* Imported in this order so later files can build on earlier ones. */
+
+/* Foundations */
+@import "./tokens.css";
+@import "./base.css";
+@import "./components.css";
+
+/* Site chrome */
+@import "./layout/header.css";
+@import "./layout/footer.css";
+
+/* Home page */
+@import "./home/hero.css";
+@import "./home/atlas.css";
+@import "./landscapes.css";
+@import "./home/atlas-panel.css";
+@import "./home/earth-balance.css";
+@import "./home/territories.css";
+@import "./home/knowledge-map.css";
+
+/* Territory pages and their exercises */
+@import "./territory.css";
+@import "./exercises/codex.css";
+@import "./exercises/detective.css";
+@import "./exercises/quiz.css";
+@import "./exercises/fix-interface.css";
+@import "./exercises/severity.css";
+@import "./exercises/before-after.css";
+@import "./exercises/audit.css";
+@import "./exercises/air.css";
+@import "./exercises/water.css";
+@import "./exercises/life.css";
+@import "./exercises/balance.css";
+
+/* Heuristics Lab, the sub-area under Fire */
+@import "./fire-lab.css";
+
+/* UX Laws, the sub-area under Water */
+@import "./water-laws.css";

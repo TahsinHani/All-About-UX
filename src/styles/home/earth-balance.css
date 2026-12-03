@@ -1,0 +1,60 @@
+/* Home: Earth balance section. */
+.earth-sec {
+  background: radial-gradient(ellipse at 30% 50%, #1a2620, var(--earth-900) 65%);
+  border-block: 1px solid var(--earth-line);
+}
+.earth-grid {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(32px, 6vw, 96px);
+  display: grid;
+}
+.earth-big {
+  filter: drop-shadow(0 30px 60px #000);
+  width: 100%;
+  max-width: 560px;
+  margin-inline: auto;
+}
+.earth-sec h2 {
+  margin-bottom: var(--s-4);
+}
+.balance-list {
+  margin: var(--s-6) 0;
+  gap: var(--s-4);
+  padding: 0;
+  list-style: none;
+  display: grid;
+}
+.balance-list li {
+  grid-template-columns: 26px 1fr;
+  align-items: center;
+  gap: 14px;
+  display: grid;
+}
+.balance-list svg {
+  color: var(--accent);
+}
+.bl-top {
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 6px;
+  display: flex;
+}
+.bl-top b {
+  color: var(--accent);
+}
+.badge {
+  color: var(--accent);
+  margin-top: 8px;
+}
+@media (width<=860px) {
+  .earth-grid {
+    grid-template-columns: 1fr;
+  }
+  .earth-big {
+    max-width: 420px;
+  }
+}
+.earth-cta {
+  margin-top: var(--s-4);
+}

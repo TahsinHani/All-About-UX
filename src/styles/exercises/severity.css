@@ -1,0 +1,132 @@
+/* Severity scale and ranking. */
+.sev-scale {
+  margin-bottom: var(--s-4);
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 6px;
+  display: grid;
+}
+.sv {
+  border-radius: var(--r-md);
+  background: var(--earth-800);
+  font-size: var(--t-xs);
+  border-top: 4px solid;
+  gap: 2px;
+  padding: 10px 12px;
+  display: grid;
+}
+.sv b {
+  font-size: var(--t-sm);
+}
+.sv span {
+  color: #cdbca9;
+}
+.sv0 {
+  border-color: #7a8a80;
+}
+.sv1 {
+  border-color: #c9b26a;
+}
+.sv2 {
+  border-color: #f0a050;
+}
+.sv3 {
+  border-color: #ff7a45;
+}
+.sv4 {
+  border-color: #ff4d3d;
+}
+@media (width<=760px) {
+  .sev-scale {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.sev-list {
+  margin: var(--s-5) 0;
+  gap: var(--s-4);
+  padding: 0;
+  list-style: none;
+  display: grid;
+}
+.sev-item fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+.sev-item legend {
+  gap: 4px;
+  padding: 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+  display: grid;
+}
+.sev-n {
+  font-size: var(--t-xs);
+  color: var(--accent);
+  font-weight: 700;
+}
+.sev-factors {
+  gap: var(--s-3);
+  margin: var(--s-4) 0;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  display: grid;
+}
+.sev-factors dt {
+  font-size: var(--t-xs);
+  color: var(--text-faint);
+  font-weight: 700;
+}
+.sev-factors dd {
+  font-size: var(--t-sm);
+  margin: 0;
+}
+@media (width<=640px) {
+  .sev-factors {
+    grid-template-columns: 1fr;
+  }
+}
+.sev-rate {
+  flex-wrap: wrap;
+  gap: 8px;
+  display: flex;
+}
+.sev-pick {
+  width: 52px;
+  height: 52px;
+  font-family: var(--font-display);
+  cursor: pointer;
+  border: 2px solid var(--earth-line);
+  background: var(--earth-700);
+  border-radius: 50%;
+  place-items: center;
+  font-size: 1.3rem;
+  font-weight: 700;
+  display: grid;
+  position: relative;
+}
+.sev-pick input {
+  opacity: 0;
+  cursor: pointer;
+  margin: 0;
+  position: absolute;
+  inset: 0;
+}
+.sev-pick:has(input:focus-visible) {
+  box-shadow: var(--focus);
+}
+.sev-pick.on {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--on-accent);
+}
+.sev-pick:has(input:disabled) {
+  cursor: default;
+}
+.sev-foot {
+  align-items: center;
+  gap: var(--s-4);
+  flex-wrap: wrap;
+  display: flex;
+}
+.sev-foot p {
+  margin: 0;
+}
