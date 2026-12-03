@@ -1,6 +1,6 @@
 # Global Design System: All About UX
 
-Global, site-wide rules, documented from `src/styles/`. The Heuristics Lab's own visual rules (stage, specimens, `hl-` classes) are in `territories/territory-01/TERRITORY_BRIEF.md` §3. Documented as implemented on 2026-12-03. The source of truth is
+Global, site-wide rules, documented from `src/styles/`. The Heuristics Lab's own visual rules (stage, specimens, `hl-` classes) are in `docs/territories/territory-01/TERRITORY_BRIEF.md` §3. Documented as implemented on 2026-12-03. The source of truth is
 `src/styles/tokens.css`. This file describes the tokens; it does not change them.
 
 ## 1. Concept

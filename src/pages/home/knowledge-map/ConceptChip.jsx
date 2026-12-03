@@ -1,5 +1,5 @@
-import { ElementGlyph } from "../../components/ElementGlyph";
-import { CONCEPTS_BY_ID } from "../../data/knowledgeMap";
+import { ElementGlyph } from "../../../components/ElementGlyph";
+import { CONCEPTS_BY_ID } from "../../../data/knowledgeMap";
 
 export function ConceptChip({ id, onPick }) {
   const concept = CONCEPTS_BY_ID[id];

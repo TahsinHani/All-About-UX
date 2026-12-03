@@ -129,7 +129,7 @@ There are previous and next links. Each lesson entry in `L` has the fields `def`
 - `useTimers()`: timeouts cancelled on unmount, for simulated waits. `focusIn()` moves focus
   after the next paint.
 
-### Lab visual rules (`styles/fire-lab.css`, 1,866 lines)
+### Lab visual rules (`styles/sub-areas/fire-lab.css`, 1,866 lines)
 
 - Every class is prefixed `hl-`. The Lab sits inside `.territory[data-element="fire"]`, so it uses
   Fire's ember palette.
@@ -166,6 +166,6 @@ These are documented so later territories can match Fire if the owner wants that
 ## 6. Files
 
 `pages/fire/FirePage.jsx`, `ForgeArt.jsx`, `exercises/` (7) · `pages/fire/lab/**` (35 files) ·
-`data/heuristics.js`, `data/fire/**` · `styles/fire-lab.css` plus the exercise CSS (`codex`,
+`data/heuristics.js`, `data/fire/**` · `styles/sub-areas/fire-lab.css` plus the exercise CSS (`codex`,
 `detective`, `quiz`, `fix-interface`, `severity`, `before-after`, `audit`) · `router/routes.js`
 (`LAB_ROOT`, `LAB_PAGES`) · `App.jsx` (lazy import).

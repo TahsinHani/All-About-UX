@@ -33,16 +33,16 @@
 @import "./exercises/balance.css";
 
 /* Heuristics Lab, the sub-area under Fire */
-@import "./fire-lab.css";
+@import "./sub-areas/fire-lab.css";
 
 /* UX Laws, the sub-area under Water */
-@import "./water-laws.css";
+@import "./sub-areas/water-laws.css";
 
 /* WCAG Playground, the sub-area under Life */
-@import "./life-wcag.css";
+@import "./sub-areas/life-wcag.css";
 
 /* UX Psychology Playground, the sub-area under Air */
-@import "./air-playground.css";
+@import "./sub-areas/air-playground.css";
 
 /* Light theme: token overrides used only when the light theme is on; the dark theme is unchanged */
 @import "./theme-light.css";

@@ -41,7 +41,10 @@ The setup suits GitHub Pages:
 ## Project structure
 
 ```
-index.html                  Page shell: meta tags, fonts, #root
+index.html                  Page shell: meta tags, fonts, #root, saved-theme script
+docs/                       Project documentation (see CLAUDE.md)
+  project-memory/           Overview, status, design system, decision log
+  territories/              One folder per territory: brief, spec, implementation status
 src/
   main.jsx                  Entry point: mounts <App /> and loads the styles
   App.jsx                   Providers, page shell (header, main, footer) and page switching
@@ -54,18 +57,18 @@ src/
     ProgressContext.js
     ProgressProvider.jsx
     useProgress.js
+  theme/theme.js            Light/dark theme: the saved choice and useTheme()
   components/               Reusable UI
-    layout/                 SiteHeader, SiteFooter, Announcer (toast + screen-reader live region)
+    layout/                 SiteHeader, ThemeToggle, SiteFooter, Announcer (toast + screen-reader live region)
     territory/              Shared territory page layout: TerritoryPage, TerritorySection, TerritoryArt
     exercises/              Shared exercises: Codex (tabbed reference), ScenarioQuiz
     Link.jsx, ScrollLink.jsx
     ElementGlyph.jsx        Element icons (Air, Water, Fire, Life, Earth)
     EarthGlobe.jsx          The four-quadrant Earth illustration
     Landscape.jsx           Animated landscape for each element
-  features/
-    knowledge-map/          The interactive concept map on the home page
   pages/
     home/                   Home page sections (hero, map, Earth balance, territories)
+      knowledge-map/        The interactive concept map
     air/                    Air page; its own exercises in air/exercises/
       playground/           UX Psychology Playground (#air/playground): exhibits, experiments, games, notebook
     water/                  Water page and exercises
@@ -94,8 +97,8 @@ src/
     territory.css           Territory page layout and each territory's palette
     layout/, home/          Styles for each area
     exercises/              One file per exercise type, plus air/water/life/balance.css
-    fire-lab.css, water-laws.css, life-wcag.css, air-playground.css
-                            The sub-areas (Heuristics Lab, UX Laws, WCAG Playground)
+    sub-areas/              fire-lab, water-laws, life-wcag, air-playground: one file per sub-area
+    theme-light.css         The light theme: token overrides, applied only in light mode
 ```
 
 ## Adding an exercise

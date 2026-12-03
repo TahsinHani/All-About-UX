@@ -1,14 +1,20 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { GLYPH_IMAGES } from "../../assets/elements/index";
-import { EarthGlobe } from "../../components/EarthGlobe";
-import { ElementGlyph } from "../../components/ElementGlyph";
-import { Landscape } from "../../components/Landscape";
-import { ELEMENTS, ELEMENT_COLORS, ELEMENT_JOBS, ELEMENT_ORDER } from "../../data/elements";
-import { CONCEPTS, CONCEPTS_BY_ID, CONNECTIONS, PATTERNS, TENSIONS } from "../../data/knowledgeMap";
-import { usePrefersReducedMotion } from "../../hooks/usePrefersReducedMotion";
-import { useProgress } from "../../progress/useProgress";
-import { routeHref } from "../../router/routes";
-import { useRouter } from "../../router/useRouter";
+import { GLYPH_IMAGES } from "../../../assets/elements/index";
+import { EarthGlobe } from "../../../components/EarthGlobe";
+import { ElementGlyph } from "../../../components/ElementGlyph";
+import { Landscape } from "../../../components/Landscape";
+import { ELEMENTS, ELEMENT_COLORS, ELEMENT_JOBS, ELEMENT_ORDER } from "../../../data/elements";
+import {
+  CONCEPTS,
+  CONCEPTS_BY_ID,
+  CONNECTIONS,
+  PATTERNS,
+  TENSIONS,
+} from "../../../data/knowledgeMap";
+import { usePrefersReducedMotion } from "../../../hooks/usePrefersReducedMotion";
+import { useProgress } from "../../../progress/useProgress";
+import { routeHref } from "../../../router/routes";
+import { useRouter } from "../../../router/useRouter";
 import { MapPanel } from "./MapPanel";
 
 const TERRITORY_LAYOUT = {

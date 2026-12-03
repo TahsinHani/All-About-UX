@@ -25,22 +25,22 @@ This is the goal, not a licence to build. Report concepts that lack a part; don'
 
 - **Fire** (including the Heuristics Lab, `#fire/lab`) is **complete**. Preserve it exactly.
 - **Water:** the UX Laws sub-area (`#water/laws`) is implemented from the owner's artifact; the Water
-  page itself is unchanged except for its entry button. Spec: `territories/territory-03/TERRITORY_SPEC.md`.
+  page itself is unchanged except for its entry button. Spec: `docs/territories/territory-03/TERRITORY_SPEC.md`.
 - **Life:** the WCAG Playground sub-area (`#life/wcag`) is implemented from the owner's artifact; the
-  Life page is unchanged except for its entry button. Spec: `territories/territory-04/TERRITORY_SPEC.md`.
+  Life page is unchanged except for its entry button. Spec: `docs/territories/territory-04/TERRITORY_SPEC.md`.
 - **Air:** the UX Psychology Playground sub-area (`#air/playground`) is implemented from the owner's
-  artifact; the Air page is unchanged except for its entry button. Spec: `territories/territory-02/TERRITORY_SPEC.md`.
+  artifact; the Air page is unchanged except for its entry button. Spec: `docs/territories/territory-02/TERRITORY_SPEC.md`.
 
 ## Project memory (open only when needed)
 
 Do not read these by default. Open one only when the task needs it.
 
-- [project-memory/PROJECT_OVERVIEW.md](project-memory/PROJECT_OVERVIEW.md): stack, routes, pages, state, history
-- [project-memory/DEVELOPMENT_STATUS.md](project-memory/DEVELOPMENT_STATUS.md): status, unfinished work, known issues
-- [project-memory/GLOBAL_DESIGN_SYSTEM.md](project-memory/GLOBAL_DESIGN_SYSTEM.md): tokens, type, components, breakpoints, motion
-- [project-memory/DECISION_LOG.md](project-memory/DECISION_LOG.md): decisions and reasons. Add new ones at the bottom
-- [territories/territory-01/](territories/territory-01/TERRITORY_BRIEF.md): **Fire, COMPLETE** (brief plus implementation status)
-- `territories/territory-02…04/`: Air, Water and Life (brief, spec; each links its original artifact)
+- [docs/project-memory/PROJECT_OVERVIEW.md](docs/project-memory/PROJECT_OVERVIEW.md): stack, routes, pages, state, history
+- [docs/project-memory/DEVELOPMENT_STATUS.md](docs/project-memory/DEVELOPMENT_STATUS.md): status, unfinished work, known issues
+- [docs/project-memory/GLOBAL_DESIGN_SYSTEM.md](docs/project-memory/GLOBAL_DESIGN_SYSTEM.md): tokens, type, components, breakpoints, motion
+- [docs/project-memory/DECISION_LOG.md](docs/project-memory/DECISION_LOG.md): decisions and reasons. Add new ones at the bottom
+- [docs/territories/territory-01/](docs/territories/territory-01/TERRITORY_BRIEF.md): **Fire, COMPLETE** (brief plus implementation status)
+- `docs/territories/territory-02…04/`: Air, Water and Life (brief, spec; each links its original artifact)
 - [README.md](README.md): setup, deployment, folder map, "Adding an exercise"
 
 ## Commands

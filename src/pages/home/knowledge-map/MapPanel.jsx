@@ -1,10 +1,16 @@
-import { ElementGlyph } from "../../components/ElementGlyph";
-import { Link } from "../../components/Link";
-import { ELEMENTS, ELEMENT_JOBS, ELEMENT_LINKS, ELEMENT_ORDER } from "../../data/elements";
-import { CONCEPTS, CONCEPTS_BY_ID, CONNECTIONS, PATTERNS, TENSIONS } from "../../data/knowledgeMap";
+import { ElementGlyph } from "../../../components/ElementGlyph";
+import { Link } from "../../../components/Link";
+import { ELEMENTS, ELEMENT_JOBS, ELEMENT_LINKS, ELEMENT_ORDER } from "../../../data/elements";
+import {
+  CONCEPTS,
+  CONCEPTS_BY_ID,
+  CONNECTIONS,
+  PATTERNS,
+  TENSIONS,
+} from "../../../data/knowledgeMap";
 import { ConceptChip } from "./ConceptChip";
 import { TensionChallenge } from "./TensionChallenge";
-import { Arrow, Kicker } from "../../components/ui";
+import { Arrow, Kicker } from "../../../components/ui";
 
 export function MapPanel({ sel, setSel, answers, setAnswers }) {
   if (!sel) {

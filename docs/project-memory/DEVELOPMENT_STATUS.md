@@ -9,15 +9,15 @@ application files were changed while writing these docs.
   implemented and verified; see [its spec](../territories/territory-02/TERRITORY_SPEC.md). Life's WCAG
   Playground (`#life/wcag`) and Water's UX Laws (`#water/laws`) were finished before it; see the
   [Life spec](../territories/territory-04/TERRITORY_SPEC.md) and the [Water spec](../territories/territory-03/TERRITORY_SPEC.md).
-- **Completed:** Fire, including the Heuristics Lab (`territories/territory-01/`). Preserve it exactly.
+- **Completed:** Fire, including the Heuristics Lab (`docs/territories/territory-01/`). Preserve it exactly.
 - **Waiting:** no territory awaits artifacts now. Air, Water and Life await the owner's review.
 - **App code changed by Claude so far:** the UX Laws sub-area (new files under `src/pages/water/museum/`,
-  `src/data/water/museum/` and `src/styles/water-laws.css`), plus small additions to `routes.js`, `App.jsx`,
+  `src/data/water/museum/` and `src/styles/sub-areas/water-laws.css`), plus small additions to `routes.js`, `App.jsx`,
   `WaterPage.jsx` (entry button) and `styles/index.css`; the WCAG Playground sub-area (new files under
-  `src/pages/life/wcag/`, `src/data/life/wcag/` and `src/styles/life-wcag.css`), plus small additions to
+  `src/pages/life/wcag/`, `src/data/life/wcag/` and `src/styles/sub-areas/life-wcag.css`), plus small additions to
   `routes.js`, `App.jsx`, `LifePage.jsx` (entry button) and `styles/index.css`; the UX Psychology
   Playground sub-area (new files under `src/pages/air/playground/`, `src/data/air/playground/` and
-  `src/styles/air-playground.css`), plus small additions to `routes.js`, `App.jsx`, `AirPage.jsx`
+  `src/styles/sub-areas/air-playground.css`), plus small additions to `routes.js`, `App.jsx`, `AirPage.jsx`
   (entry button) and `styles/index.css`.
 - **Where things are:** concept and architecture in [PROJECT_OVERVIEW](PROJECT_OVERVIEW.md);
   decisions in [DECISION_LOG](DECISION_LOG.md); tokens and UI in [GLOBAL_DESIGN_SYSTEM](GLOBAL_DESIGN_SYSTEM.md);
@@ -109,7 +109,7 @@ functionality, which is not defined yet.
 | Date       | Change |
 | ---------- | ------ |
 | 2026-12-03 | Audit. Added CLAUDE.md, PROJECT_CONTEXT.md, TASK_TRACKER.md and DESIGN_SYSTEM.md. No app code changed |
-| 2026-12-03 | Docs reorganised into `project-memory/` and `territories/territory-01…04/`. The root docs were moved, not duplicated |
+| 2026-12-03 | Docs reorganised into `docs/project-memory/` and `docs/territories/territory-01…04/`. The root docs were moved, not duplicated |
 | 2026-12-03 | The owner confirmed Fire is the completed territory and that Air, Water and Life await design artifacts. Territory folders renumbered by content (01 Fire, 02 Air, 03 Water, 04 Life). Fire brief and implementation status written in detail. Placeholder briefs for the other three. No app code changed |
 | 2026-12-03 | Added the token-efficiency, artifact, session-completion and compaction rules to CLAUDE.md (D26). No app code changed |
 | 2026-12-03 | Resume checkpoint, exact next action and decisions D27–D29 added before compaction. No app code changed |

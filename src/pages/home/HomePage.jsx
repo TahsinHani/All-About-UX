@@ -1,4 +1,4 @@
-import { KnowledgeMap } from "../../features/knowledge-map/KnowledgeMap";
+import { KnowledgeMap } from "./knowledge-map/KnowledgeMap";
 import { EarthBalance } from "./EarthBalance";
 import { Hero } from "./Hero";
 import { TerritoryList } from "./TerritoryList";

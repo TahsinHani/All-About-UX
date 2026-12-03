@@ -1,6 +1,6 @@
-import { TENSIONS } from "../../data/knowledgeMap";
+import { TENSIONS } from "../../../data/knowledgeMap";
 import { ConceptChip } from "./ConceptChip";
-import { Feedback, Kicker } from "../../components/ui";
+import { Feedback, Kicker } from "../../../components/ui";
 
 export function TensionChallenge({ tension, setSel, answers, setAnswers }) {
   const index = TENSIONS.indexOf(tension);

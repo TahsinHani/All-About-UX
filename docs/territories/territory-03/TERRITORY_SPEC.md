@@ -103,7 +103,7 @@ achievements.
 ## 2. Visual specification
 
 - **Theme:** Water. The artifact's colour roles map onto Water tokens through `--lm-*` variables
-  in `src/styles/water-laws.css`:
+  in `src/styles/sub-areas/water-laws.css`:
 
   | Role | Token |
   | ---- | ----- |
@@ -197,7 +197,7 @@ achievements.
   - The text of each experiment and game (rounds, cases, situations, mock-ups) lives inside its
     component, as in the Water page's existing Fitts, Hick, Jakob and Gestalt exercises.
 - **Styles:**
-  - `src/styles/water-laws.css` is imported last in `styles/index.css`. Everything is scoped under
+  - `src/styles/sub-areas/water-laws.css` is imported last in `styles/index.css`. Everything is scoped under
     `.lm`, and component classes are prefixed `lm-`.
   - Layout uses the artifact's own Tailwind-style utility class names (for example `flex`, `gap-4`,
     `text-[15px]`). Only the roughly 300 utilities in use are generated from the artifact's

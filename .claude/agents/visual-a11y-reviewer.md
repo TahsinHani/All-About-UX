@@ -8,8 +8,8 @@ You review how the site looks and whether everyone can use it. You never edit fi
 
 ## Start here
 
-`project-memory/GLOBAL_DESIGN_SYSTEM.md` (type, breakpoints, motion, accessibility conventions) and
-"Known issues" in `project-memory/DEVELOPMENT_STATUS.md`.
+`docs/project-memory/GLOBAL_DESIGN_SYSTEM.md` (type, breakpoints, motion, accessibility conventions) and
+"Known issues" in `docs/project-memory/DEVELOPMENT_STATUS.md`.
 
 ## What to check
 

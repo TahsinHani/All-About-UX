@@ -68,13 +68,13 @@ highlighting and theming.
 
 ## 5. Source layout
 
-See the folder map in [README.md](../README.md). In summary:
+See the folder map in [README.md](../../README.md). In summary:
 
 - `components/`: shared UI, including the layout (header, footer, announcer), the territory page
   shell, shared exercises (`Codex`, `ScenarioQuiz`, `Detective`, `Audit`), `ElementGlyph`,
   `EarthGlobe`, `Landscape` and `ui.jsx` (`Arrow`, `Kicker`, `Meter`, `Feedback`, `Field`).
 - `pages/<element>/`: the page file and `exercises/`. `pages/fire/lab/` is the Heuristics Lab.
-- `features/knowledge-map/`: the interactive concept map on the home page.
+- `pages/home/knowledge-map/`: the interactive concept map on the home page.
 - `data/`: all text content (see §7).
 - `progress/`, `router/`, `hooks/usePrefersReducedMotion.js`, `utils/contrast.js`
   (WCAG contrast maths) and `utils/seededShuffle.js`.
@@ -89,7 +89,7 @@ See the folder map in [README.md](../README.md). In summary:
   embers and an Earth limb with a four-colour rim. It has the headline "Four Elements. One
   Experience.", two CTAs ("Explore the Earth" scrolls to `#atlas`, "Begin in Air") and the
   element strip.
-- **Knowledge Map** (`features/knowledge-map/`): 16 concepts, 18 connections, 5 tensions and 3
+- **Knowledge Map** (`pages/home/knowledge-map/`): 16 concepts, 18 connections, 5 tensions and 3
   patterns (`data/knowledgeMap.js`). It has a "links" view and a "tensions" view, a side
   `MapPanel` and a `TensionChallenge` whose answers persist in `aaux.tensions.v1`. It uses
   territory landscapes and the Earth globe, and respects reduced motion.
@@ -190,10 +190,10 @@ Folder 01 is the completed reference territory; 02 to 04 follow site order.
 
 | Folder | Territory | Status | Docs |
 | ------ | --------- | ------ | ---- |
-| `territories/territory-01/` | Fire: UX Heuristics, plus the Heuristics Lab | **Complete** (preserve exactly) | [brief](../territories/territory-01/TERRITORY_BRIEF.md), [status](../territories/territory-01/IMPLEMENTATION_STATUS.md) |
-| `territories/territory-02/` | Air: UX Psychology | UX Psychology Playground implemented | [brief](../territories/territory-02/TERRITORY_BRIEF.md), [spec](../territories/territory-02/TERRITORY_SPEC.md) |
-| `territories/territory-03/` | Water: UX Laws | UX Laws implemented | [brief](../territories/territory-03/TERRITORY_BRIEF.md), [spec](../territories/territory-03/TERRITORY_SPEC.md) |
-| `territories/territory-04/` | Life: WCAG Accessibility | WCAG Playground implemented | [brief](../territories/territory-04/TERRITORY_BRIEF.md), [spec](../territories/territory-04/TERRITORY_SPEC.md) |
+| `docs/territories/territory-01/` | Fire: UX Heuristics, plus the Heuristics Lab | **Complete** (preserve exactly) | [brief](../territories/territory-01/TERRITORY_BRIEF.md), [status](../territories/territory-01/IMPLEMENTATION_STATUS.md) |
+| `docs/territories/territory-02/` | Air: UX Psychology | UX Psychology Playground implemented | [brief](../territories/territory-02/TERRITORY_BRIEF.md), [spec](../territories/territory-02/TERRITORY_SPEC.md) |
+| `docs/territories/territory-03/` | Water: UX Laws | UX Laws implemented | [brief](../territories/territory-03/TERRITORY_BRIEF.md), [spec](../territories/territory-03/TERRITORY_SPEC.md) |
+| `docs/territories/territory-04/` | Life: WCAG Accessibility | WCAG Playground implemented | [brief](../territories/territory-04/TERRITORY_BRIEF.md), [spec](../territories/territory-04/TERRITORY_SPEC.md) |
 
 The earlier Air, Water and Life pages (§6) are unchanged apart from an entry button to each
 sub-area.

@@ -8,9 +8,9 @@ You keep the design system consistent. You never edit files.
 
 ## Start here
 
-- `project-memory/GLOBAL_DESIGN_SYSTEM.md` and `src/styles/tokens.css` (the source of truth).
-- "Known issues" in `project-memory/DEVELOPMENT_STATUS.md`: don't re-report these as new.
-- The relevant decisions in `project-memory/DECISION_LOG.md` (for example, light-themed specimens
+- `docs/project-memory/GLOBAL_DESIGN_SYSTEM.md` and `src/styles/tokens.css` (the source of truth).
+- "Known issues" in `docs/project-memory/DEVELOPMENT_STATUS.md`: don't re-report these as new.
+- The relevant decisions in `docs/project-memory/DECISION_LOG.md` (for example, light-themed specimens
   and artifact category colours are deliberate).
 
 ## What to check
