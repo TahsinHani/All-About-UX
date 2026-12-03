@@ -74,7 +74,7 @@ const QUADRANT_STARS = {
   ],
 };
 
-export function EarthGlobe({ balance, highlight, label, className }) {
+export function EarthGlobe({ balance, highlight, label, className, orbit = true }) {
   const uid = useId().replace(/:/g, "");
   const quadrants = ["air", "water", "fire", "life"];
   return (
@@ -199,16 +199,18 @@ export function EarthGlobe({ balance, highlight, label, className }) {
         strokeOpacity=".5"
         strokeWidth="1.5"
       />
-      <ellipse
-        cx="200"
-        cy="200"
-        rx="188"
-        ry="54"
-        fill="none"
-        stroke="#d9c27a"
-        strokeOpacity=".35"
-        transform="rotate(-18 200 200)"
-      />
+      {orbit && (
+        <ellipse
+          cx="200"
+          cy="200"
+          rx="188"
+          ry="54"
+          fill="none"
+          stroke="#d9c27a"
+          strokeOpacity=".35"
+          transform="rotate(-18 200 200)"
+        />
+      )}
     </svg>
   );
 }

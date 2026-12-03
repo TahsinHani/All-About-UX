@@ -146,11 +146,6 @@ export function Hero() {
           stroke="url(#rim)"
           strokeWidth="2.5"
         />
-        <g fill="none" stroke="#34483d">
-          <ellipse cx="720" cy="1566" rx="760" ry="700" />
-          <ellipse cx="720" cy="1566" rx="480" ry="740" />
-          <ellipse cx="720" cy="1566" rx="180" ry="790" />
-        </g>
       </svg>
       <div className="wrap opening-in">
         <p className="eyebrow">

@@ -267,9 +267,6 @@ export function KnowledgeMap() {
             </defs>
             <rect width="1000" height="760" rx="28" fill="url(#km-sea)" />
             <g fill="none" stroke="#34483d" aria-hidden="true">
-              {[150, 250, 350].map((item) => (
-                <ellipse key={item} cx="500" cy="380" rx={item * 1.4} ry={item} />
-              ))}
               <path d="M0 380H1000M500 0V760" strokeDasharray="2 8" />
             </g>
             {ELEMENT_ORDER.map((id) => {
@@ -425,7 +422,7 @@ export function KnowledgeMap() {
                   transition: "opacity 300ms",
                 }}
               >
-                <EarthGlobe balance={balance} highlight={focus?.el ?? null} />
+                <EarthGlobe balance={balance} highlight={focus?.el ?? null} orbit={false} />
               </svg>
               <rect
                 x="418"
