@@ -67,6 +67,7 @@ src/
   pages/
     home/                   Home page sections (hero, map, Earth balance, territories)
     air/                    Air page; its own exercises in air/exercises/
+      playground/           UX Psychology Playground (#air/playground): exhibits, experiments, games, notebook
     water/                  Water page and exercises
       museum/               UX Laws (#water/laws): exhibits, experiments, games, map, search
     fire/                   Fire page and exercises
@@ -82,6 +83,7 @@ src/
     fire/lab/content.js     Heuristics Lab text: lessons, mysteries, games, achievements
     water/museum/           UX Laws data: exhibits, categories, connections, games
     life/wcag/              WCAG Playground data: 86 criteria, page text, Detective and Match-Up
+    air/playground/         UX Psychology Playground data: 24 concepts, experiments, games, ethics
   hooks/                    usePrefersReducedMotion
   utils/                    seededShuffle, contrast (WCAG contrast maths)
   assets/elements/          Element glyph images
@@ -92,7 +94,7 @@ src/
     territory.css           Territory page layout and each territory's palette
     layout/, home/          Styles for each area
     exercises/              One file per exercise type, plus air/water/life/balance.css
-    fire-lab.css, water-laws.css, life-wcag.css
+    fire-lab.css, water-laws.css, life-wcag.css, air-playground.css
                             The sub-areas (Heuristics Lab, UX Laws, WCAG Playground)
 ```
 

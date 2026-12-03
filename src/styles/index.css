@@ -40,3 +40,6 @@
 
 /* WCAG Playground, the sub-area under Life */
 @import "./life-wcag.css";
+
+/* UX Psychology Playground, the sub-area under Air */
+@import "./air-playground.css";

@@ -44,7 +44,7 @@ There are only two runtime dependencies: `react` and `react-dom`.
    the skip link, `SiteHeader`, `<main id="main" tabIndex=-1 data-element=…>` holding the page,
    `SiteFooter` and `Announcer`.
    - When the route changes, it sets `document.title`, scrolls to the top instantly and focuses `<main>`. This is skipped on the first render.
-   - `HeuristicsLabPage` is loaded with `React.lazy` as a separate chunk. The `Suspense` fallback text is "Loading the Heuristics Lab…".
+   - The four sub-areas (Heuristics Lab, UX Laws, WCAG Playground, UX Psychology Playground) are each loaded with `React.lazy` as separate chunks.
 
 ## 4. Routes (hash-based, `src/router/routes.js`)
 
@@ -57,6 +57,9 @@ There are only two runtime dependencies: `react` and `react-dom`.
 | `#fire/lab`                         | Heuristics Lab home                        |
 | `#fire/lab/<page>`                  | `heuristics, experiments, play, spot, showdown, drill, map, notebook, references, about` |
 | `#fire/lab/01` … `#fire/lab/10`     | Lesson pages                               |
+| `#air/playground…`                  | UX Psychology Playground ([spec](../territories/territory-02/TERRITORY_SPEC.md)) |
+| `#water/laws…`                      | UX Laws ([spec](../territories/territory-03/TERRITORY_SPEC.md)) |
+| `#life/wcag…`                       | WCAG Playground ([spec](../territories/territory-04/TERRITORY_SPEC.md)) |
 
 `Link` (`components/Link.jsx`) calls `go()`, which sets `location.hash`. Modifier clicks keep
 the default browser behaviour. `ScrollLink` scrolls to an in-page id and moves focus there,
@@ -155,6 +158,9 @@ breadcrumb, footer, toast and live region. Its content is in `data/fire/lab/cont
 | `aaux.tensions.v1`   | `KnowledgeMap`                       | tension challenge answers                                      |
 | `aaux.fire.audit.v1` | Fire Usability Audit                 | audit checklist state                                          |
 | `aaux.life.audit.v1` | Life Accessibility Audit             | audit checklist state                                          |
+| `aaux.air.playground.v1` | UX Psychology Playground         | see the Air spec                                               |
+| `aaux.water.museum.v1` | UX Laws                            | see the Water spec                                             |
+| `aaux.life.wcag.v1`, `aaux.life.wcag.display.v1` | WCAG Playground | progress and display settings                    |
 
 Every read and write is wrapped in `try/catch` so the site still works when storage is
 unavailable. `complete(id)` announces "Knowledge fragment recovered: …" or "Badge earned: …"
@@ -176,23 +182,21 @@ toast that clears after 5.2 s. The footer's "Clear my progress" (with confirmati
   `index.html`.
 - All source files are dated 2026-12-03. `README.md` and `dist/` were last written at about
   15:53–15:55 that day.
-- The project is **not a git repository** yet.
+- Since the audit the project has become a git repository (`main`, GitHub remote `origin`).
 
 ## 10. Territories: status and where they are documented
 
-Status confirmed by the owner on 2026-12-03. Folder numbers follow the status: the completed
-territory is 01, and the territories awaiting artifacts are 02 to 04 (in site order).
+Folder 01 is the completed reference territory; 02 to 04 follow site order.
 
 | Folder | Territory | Status | Docs |
 | ------ | --------- | ------ | ---- |
-| `territories/territory-01/` | Fire: UX Heuristics, plus the Heuristics Lab | **Complete** (reference; preserve exactly) | [TERRITORY_BRIEF](../territories/territory-01/TERRITORY_BRIEF.md), [IMPLEMENTATION_STATUS](../territories/territory-01/IMPLEMENTATION_STATUS.md) |
-| `territories/territory-02/` | Air: UX Psychology | Awaiting Claude App artifacts | [TERRITORY_BRIEF](../territories/territory-02/TERRITORY_BRIEF.md) (placeholder), `artifacts/` |
-| `territories/territory-03/` | Water: UX Laws | Awaiting Claude App artifacts | [TERRITORY_BRIEF](../territories/territory-03/TERRITORY_BRIEF.md) (placeholder), `artifacts/` |
-| `territories/territory-04/` | Life: WCAG Accessibility | Awaiting Claude App artifacts | [TERRITORY_BRIEF](../territories/territory-04/TERRITORY_BRIEF.md) (placeholder), `artifacts/` |
+| `territories/territory-01/` | Fire: UX Heuristics, plus the Heuristics Lab | **Complete** (preserve exactly) | [brief](../territories/territory-01/TERRITORY_BRIEF.md), [status](../territories/territory-01/IMPLEMENTATION_STATUS.md) |
+| `territories/territory-02/` | Air: UX Psychology | UX Psychology Playground implemented | [brief](../territories/territory-02/TERRITORY_BRIEF.md), [spec](../territories/territory-02/TERRITORY_SPEC.md) |
+| `territories/territory-03/` | Water: UX Laws | UX Laws implemented | [brief](../territories/territory-03/TERRITORY_BRIEF.md), [spec](../territories/territory-03/TERRITORY_SPEC.md) |
+| `territories/territory-04/` | Life: WCAG Accessibility | WCAG Playground implemented | [brief](../territories/territory-04/TERRITORY_BRIEF.md), [spec](../territories/territory-04/TERRITORY_SPEC.md) |
 
-Air, Water and Life already have working territory pages (described in §6) from the earlier
-build. These **stay as they are**. New functionality will be **added** to them once the owner
-provides Claude App artifacts. That functionality is not defined anywhere yet.
+The earlier Air, Water and Life pages (§6) are unchanged apart from an entry button to each
+sub-area.
 
 Earth (the Balance Challenge, `#balance`) is not one of the four territories. It is documented
 in §6 and in [DEVELOPMENT_STATUS.md](DEVELOPMENT_STATUS.md).

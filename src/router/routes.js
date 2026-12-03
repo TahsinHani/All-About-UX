@@ -43,10 +43,23 @@ function isWcagRoute(hash) {
   return hash.startsWith(`${WCAG_ROOT}/`) && /^[a-z-]+$/.test(hash.slice(WCAG_ROOT.length + 1));
 }
 
+// The UX Psychology Playground lives under Air: "air/playground" and "air/playground/<page>", such
+// as "air/playground/library" or a concept, "air/playground/hick". Unknown pages show its home.
+export const PLAYGROUND_ROOT = "air/playground";
+
+function isPlaygroundRoute(hash) {
+  if (hash === PLAYGROUND_ROOT) return true;
+  return (
+    hash.startsWith(`${PLAYGROUND_ROOT}/`) &&
+    /^[a-z-]+$/.test(hash.slice(PLAYGROUND_ROOT.length + 1))
+  );
+}
+
 export function readRouteFromHash() {
   const hash = location.hash.replace(/^#/, "");
   if (hash === "spirit") return "life";
-  if (isLabRoute(hash) || isMuseumRoute(hash) || isWcagRoute(hash)) return hash;
+  if (isLabRoute(hash) || isMuseumRoute(hash) || isWcagRoute(hash) || isPlaygroundRoute(hash))
+    return hash;
   return ROUTES.includes(hash) ? hash : "home";
 }
 

@@ -11,7 +11,7 @@ import { LifePage } from "./pages/life/LifePage";
 import { ProgressProvider } from "./progress/ProgressProvider";
 import { WaterPage } from "./pages/water/WaterPage";
 import { RouterProvider } from "./router/RouterProvider";
-import { LAB_ROOT, MUSEUM_ROOT, WCAG_ROOT, routeElement } from "./router/routes";
+import { LAB_ROOT, MUSEUM_ROOT, PLAYGROUND_ROOT, WCAG_ROOT, routeElement } from "./router/routes";
 import { useRouter } from "./router/useRouter";
 
 const PAGE_TITLES = {
@@ -42,6 +42,12 @@ const WcagPlaygroundPage = lazy(() =>
     default: module.WcagPage,
   })),
 );
+// UX Psychology Playground routes ("air/playground…") render the Playground page, loaded only when visited.
+const PsychologyPlaygroundPage = lazy(() =>
+  import("./pages/air/playground/PlaygroundPage").then((module) => ({
+    default: module.PlaygroundPage,
+  })),
+);
 const PAGES = {
   home: HomePage,
   air: AirPage,
@@ -56,7 +62,7 @@ function AppShell() {
   const mainRef = useRef(null);
   const isFirstRender = useRef(true);
   useEffect(() => {
-    // Heuristics Lab, UX Laws and WCAG Playground pages set their own titles.
+    // The sub-areas (Heuristics Lab, UX Laws, WCAG and UX Psychology Playgrounds) set their own titles.
     if (PAGE_TITLES[route]) document.title = PAGE_TITLES[route];
     if (isFirstRender.current) {
       isFirstRender.current = false;
@@ -76,7 +82,9 @@ function AppShell() {
       ? UxLawsPage
       : route.startsWith(WCAG_ROOT)
         ? WcagPlaygroundPage
-        : (PAGES[route] ?? HomePage);
+        : route.startsWith(PLAYGROUND_ROOT)
+          ? PsychologyPlaygroundPage
+          : (PAGES[route] ?? HomePage);
   const element = routeElement(route);
   return (
     <>

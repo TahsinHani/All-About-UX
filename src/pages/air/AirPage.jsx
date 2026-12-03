@@ -1,3 +1,4 @@
+import { Link } from "../../components/Link";
 import { ScenarioQuiz } from "../../components/exercises/ScenarioQuiz";
 import { TerritoryArt } from "../../components/territory/TerritoryArt";
 import { TerritoryPage } from "../../components/territory/TerritoryPage";
@@ -63,6 +64,12 @@ export function AirPage() {
       art={<TerritoryArt element="air" />}
       {...AIR_PAGE}
       exercises={EXERCISES}
+      extraLinks={
+        // The only addition to the Air page: the way into the UX Psychology Playground.
+        <Link to="air/playground" className="btn">
+          Enter UX Psychology Playground <span className="arrow">→</span>
+        </Link>
+      }
     />
   );
 }

@@ -4,6 +4,23 @@ All About UX: a static React 19 + Vite 8 site, an "explorable atlas" of UX psych
 UX laws (Water), usability heuristics (Fire), accessibility (Life) and the Earth Balance
 Challenge. No backend; progress lives in `localStorage`. Deployed to GitHub Pages.
 
+## Purpose
+
+The site explains UI/UX through the material elements, and **attaches a practical task to every
+concept**. Air (wind) is the human mind (UX psychology), Water the flow of interaction (UX laws),
+Fire the craft of usability (heuristics), Life access for everyone (WCAG), and Earth the balance of
+all four. The target audience is not recorded yet: ask before assuming one.
+
+A complete concept has:
+
+1. **Theory:** a plain definition and how it shows up in interfaces.
+2. **Practical task:** something the visitor does, with feedback. Reading alone does not count.
+3. **Evidence note:** how strong the claim is and where it stops. Never invent sources; mark
+   unverified claims as unverified.
+4. **Access:** the task works by keyboard and announces its result.
+
+This is the goal, not a licence to build. Report concepts that lack a part; don't fill gaps unasked.
+
 ## Status (2026-12-03)
 
 - **Fire** (including the Heuristics Lab, `#fire/lab`) is **complete**. Preserve it exactly.
@@ -11,8 +28,8 @@ Challenge. No backend; progress lives in `localStorage`. Deployed to GitHub Page
   page itself is unchanged except for its entry button. Spec: `territories/territory-03/TERRITORY_SPEC.md`.
 - **Life:** the WCAG Playground sub-area (`#life/wcag`) is implemented from the owner's artifact; the
   Life page is unchanged except for its entry button. Spec: `territories/territory-04/TERRITORY_SPEC.md`.
-- **Air:** the existing page stays as it is. New functionality is **awaiting design artifacts**
-  from the owner. Do not implement or invent requirements before they arrive.
+- **Air:** the UX Psychology Playground sub-area (`#air/playground`) is implemented from the owner's
+  artifact; the Air page is unchanged except for its entry button. Spec: `territories/territory-02/TERRITORY_SPEC.md`.
 
 ## Project memory (open only when needed)
 
@@ -23,7 +40,7 @@ Do not read these by default. Open one only when the task needs it.
 - [project-memory/GLOBAL_DESIGN_SYSTEM.md](project-memory/GLOBAL_DESIGN_SYSTEM.md): tokens, type, components, breakpoints, motion
 - [project-memory/DECISION_LOG.md](project-memory/DECISION_LOG.md): decisions and reasons. Add new ones at the bottom
 - [territories/territory-01/](territories/territory-01/TERRITORY_BRIEF.md): **Fire, COMPLETE** (brief plus implementation status)
-- `territories/territory-02…04/`: Air (placeholder brief), Water and Life (brief, spec, `artifacts/`)
+- `territories/territory-02…04/`: Air, Water and Life (brief, spec, `artifacts/`)
 - [README.md](README.md): setup, deployment, folder map, "Adding an exercise"
 
 ## Commands
@@ -46,12 +63,25 @@ There are no tests and no test framework.
 - In large content files (e.g. `src/data/**`), search first, then read only the matching range.
 - Never read `dist/`, `node_modules/`, `_original-build/` or `package-lock.json`.
 
+## Reviews and specialists
+
+Three report-only subagents live in `.claude/agents/`. Use them only when the owner asks:
+
+- `ux-theory-reviewer`: correctness, evidence and concept-to-task coverage
+- `design-system-keeper`: tokens, duplicated styles and drift between elements
+- `visual-a11y-reviewer`: layout, responsiveness and accessibility
+
+They may read across territories (the one exception to the one-territory rule) and never edit.
+Save their reports in `reviews/`. Act only on findings the owner approves.
+
 ## Artifacts → requirements
 
 - The owner's original Claude Artifacts are the reference source. Put them in
   `territories/territory-0N/artifacts/`.
 - Analyse each artifact **once**. Record the extracted requirements in that territory's
-  `TERRITORY_BRIEF.md` (the territory specification). Don't re-analyse an artifact that hasn't changed.
+  `TERRITORY_SPEC.md` (the sub-area built from the artifact); `TERRITORY_BRIEF.md` describes the
+  existing page and status (for Fire, the brief is the specification). Don't re-analyse an artifact
+  that hasn't changed.
 - Never simplify the original interactions or animations. Never invent missing requirements: ask instead.
 
 ## Development
@@ -71,7 +101,7 @@ There are no tests and no test framework.
 - Accessibility is a core feature. Keep 48px targets, visible focus (`--focus`), live-region
   announcements, focus management after actions, and `prefers-reduced-motion` support.
 - `_original-build/` is a read-only backup of the old minified build. Never edit or deploy it.
-- Not a git repository yet. Commit or push only when asked.
+- Git repository (`main`, GitHub remote `origin`). Commit or push only when asked.
 
 ## Documentation
 

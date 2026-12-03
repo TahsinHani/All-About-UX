@@ -180,3 +180,17 @@ Fluid sizing with `clamp()` is used for type, band padding, panel padding and he
   and ancestor routes, and `aria-labelledby` on sections.
 - Announcements: `role=status` / `aria-live=polite` regions, with a visual toast that mirrors them.
 - Selection colour is the accent on `--earth-900`.
+
+## 9. Sub-area stylesheets
+
+§1–8 were written before three of the sub-areas existed. Each of these scopes its styles and maps
+its own colour roles onto the territory tokens:
+
+| Sub-area | File | Root and class prefix | Notes |
+| -------- | ---- | --------------------- | ----- |
+| UX Psychology Playground | `air-playground.css` | `.ap`, `ap-` | [Air spec §2](../territories/territory-02/TERRITORY_SPEC.md); D41 |
+| UX Laws | `water-laws.css` | `.lm`, `lm-` plus scoped utility classes | D31, D33 |
+| WCAG Playground | `life-wcag.css` | `.wp`, `wp-` | D37 |
+
+Some literal colours remain in them (for example artifact category colours and WCAG pass/fail
+colours). They have not been audited yet.
