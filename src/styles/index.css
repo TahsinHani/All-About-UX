@@ -37,3 +37,6 @@
 
 /* UX Laws, the sub-area under Water */
 @import "./water-laws.css";
+
+/* WCAG Playground, the sub-area under Life */
+@import "./life-wcag.css";

@@ -9,8 +9,10 @@ Challenge. No backend; progress lives in `localStorage`. Deployed to GitHub Page
 - **Fire** (including the Heuristics Lab, `#fire/lab`) is **complete**. Preserve it exactly.
 - **Water:** the UX Laws sub-area (`#water/laws`) is implemented from the owner's artifact; the Water
   page itself is unchanged except for its entry button. Spec: `territories/territory-03/TERRITORY_SPEC.md`.
-- **Air, Life:** the existing pages stay as they are. New functionality is **awaiting
-  design artifacts** from the owner. Do not implement or invent requirements before they arrive.
+- **Life:** the WCAG Playground sub-area (`#life/wcag`) is implemented from the owner's artifact; the
+  Life page is unchanged except for its entry button. Spec: `territories/territory-04/TERRITORY_SPEC.md`.
+- **Air:** the existing page stays as it is. New functionality is **awaiting design artifacts**
+  from the owner. Do not implement or invent requirements before they arrive.
 
 ## Project memory (open only when needed)
 
@@ -21,7 +23,7 @@ Do not read these by default. Open one only when the task needs it.
 - [project-memory/GLOBAL_DESIGN_SYSTEM.md](project-memory/GLOBAL_DESIGN_SYSTEM.md): tokens, type, components, breakpoints, motion
 - [project-memory/DECISION_LOG.md](project-memory/DECISION_LOG.md): decisions and reasons. Add new ones at the bottom
 - [territories/territory-01/](territories/territory-01/TERRITORY_BRIEF.md): **Fire, COMPLETE** (brief plus implementation status)
-- `territories/territory-02…04/`: Air, Water and Life. Placeholder briefs plus `artifacts/`
+- `territories/territory-02…04/`: Air (placeholder brief), Water and Life (brief, spec, `artifacts/`)
 - [README.md](README.md): setup, deployment, folder map, "Adding an exercise"
 
 ## Commands

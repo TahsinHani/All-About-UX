@@ -34,10 +34,19 @@ function isMuseumRoute(hash) {
   return hash.startsWith(`${MUSEUM_ROOT}/`) && MUSEUM_PATH.test(hash.slice(MUSEUM_ROOT.length + 1));
 }
 
+// The WCAG Playground lives under Life: "life/wcag" and "life/wcag/<page>", such as
+// "life/wcag/flashcards". The Playground shows its home page for pages it doesn't know.
+export const WCAG_ROOT = "life/wcag";
+
+function isWcagRoute(hash) {
+  if (hash === WCAG_ROOT) return true;
+  return hash.startsWith(`${WCAG_ROOT}/`) && /^[a-z-]+$/.test(hash.slice(WCAG_ROOT.length + 1));
+}
+
 export function readRouteFromHash() {
   const hash = location.hash.replace(/^#/, "");
   if (hash === "spirit") return "life";
-  if (isLabRoute(hash) || isMuseumRoute(hash)) return hash;
+  if (isLabRoute(hash) || isMuseumRoute(hash) || isWcagRoute(hash)) return hash;
   return ROUTES.includes(hash) ? hash : "home";
 }
 
@@ -45,5 +54,6 @@ export function routeHref(route) {
   return route === "home" ? "#home" : `#${route}`;
 }
 
-/** The element a route belongs to: "fire/lab/03" → "fire", "water/laws/map" → "water". */
+/** The element a route belongs to: "fire/lab/03" → "fire", "water/laws/map" → "water",
+ * "life/wcag/play" → "life". */
 export const routeElement = (route) => route.split("/")[0];

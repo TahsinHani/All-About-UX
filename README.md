@@ -72,6 +72,7 @@ src/
     fire/                   Fire page and exercises
       lab/                  Heuristics Lab (#fire/lab): lessons, experiments, games, map, notebook
     life/                   Life page and exercises
+      wcag/                 WCAG Playground (#life/wcag): learn, practise, games, reference
     balance/                Earth Balance Challenge
   data/                     All written content, kept separate from the components
     elements.js, heuristics.js, knowledgeMap.js
@@ -80,6 +81,7 @@ src/
                             Each has page.js (page text and section order) plus exercise content
     fire/lab/content.js     Heuristics Lab text: lessons, mysteries, games, achievements
     water/museum/           UX Laws data: exhibits, categories, connections, games
+    life/wcag/              WCAG Playground data: 86 criteria, page text, Detective and Match-Up
   hooks/                    usePrefersReducedMotion
   utils/                    seededShuffle, contrast (WCAG contrast maths)
   assets/elements/          Element glyph images
@@ -90,6 +92,8 @@ src/
     territory.css           Territory page layout and each territory's palette
     layout/, home/          Styles for each area
     exercises/              One file per exercise type, plus air/water/life/balance.css
+    fire-lab.css, water-laws.css, life-wcag.css
+                            The sub-areas (Heuristics Lab, UX Laws, WCAG Playground)
 ```
 
 ## Adding an exercise

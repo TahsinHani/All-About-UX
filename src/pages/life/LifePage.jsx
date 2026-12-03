@@ -1,3 +1,4 @@
+import { Link } from "../../components/Link";
 import { TerritoryArt } from "../../components/territory/TerritoryArt";
 import { TerritoryPage } from "../../components/territory/TerritoryPage";
 import { ELEMENTS } from "../../data/elements";
@@ -29,6 +30,12 @@ export function LifePage() {
       art={<TerritoryArt element="life" />}
       {...LIFE_PAGE}
       exercises={EXERCISES}
+      extraLinks={
+        // The only addition to the Life page: the way into the WCAG Playground.
+        <Link to="life/wcag" className="btn">
+          Enter WCAG Playground <span className="arrow">→</span>
+        </Link>
+      }
     />
   );
 }
