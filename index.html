@@ -20,6 +20,16 @@
     <!-- Browser toolbar colour on mobile -->
     <meta name="theme-color" content="#0f1512" />
 
+    <!-- Colour theme: apply a saved light-theme choice before the first paint (see src/theme/theme.js) -->
+    <script>
+      try {
+        if (localStorage.getItem("aaux.theme.v1") === "light") {
+          document.documentElement.dataset.theme = "light";
+          document.querySelector('meta[name="theme-color"]').content = "#f7f4ec";
+        }
+      } catch (e) {}
+    </script>
+
     <!-- Fonts: Fraunces (headings) and Manrope (body text) from Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />

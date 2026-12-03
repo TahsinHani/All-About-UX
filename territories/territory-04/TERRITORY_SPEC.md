@@ -2,7 +2,7 @@
 
 The specification for the **WCAG Playground**, a sub-area of the Life territory at `#life/wcag…`.
 It was built from the owner's Claude artifact "WCAG Playground prototype" (see
-[artifacts/README.md](artifacts/README.md)), which was analysed once on 2026-12-03. Everything below
+[claude.ai](https://claude.ai/artifact/TwX98G3HtKvBxNwyviM8S7)), which was analysed once on 2026-12-03. Everything below
 records what the artifact does and how this site implements it. Changes from the artifact are listed
 in §5.3. The existing Life page is described in [TERRITORY_BRIEF.md](TERRITORY_BRIEF.md) and stays as
 it is.

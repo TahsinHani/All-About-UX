@@ -1,7 +1,7 @@
 # UX Laws: territory specification (Water)
 
 The UX Laws area is a sub-area of Water at `#water/laws…`. It was built from the owner's Claude
-artifact (see [artifacts/README.md](artifacts/README.md)) and follows the same pattern as Fire's
+artifact (see [claude.ai](https://claude.ai/artifact/5NS3vaBDAXx4wBachJKSqe)) and follows the same pattern as Fire's
 Heuristics Lab. The Water page itself is unchanged, apart from one entry button.
 
 Status, decisions and open questions are kept in [TERRITORY_BRIEF.md](TERRITORY_BRIEF.md). This

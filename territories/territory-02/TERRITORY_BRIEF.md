@@ -3,8 +3,8 @@
 **Status (2026-12-03): UX Psychology Playground sub-area implemented** (`#air/playground…`), built
 from the owner's artifact and following the pattern of Fire's Heuristics Lab, Water's UX Laws and
 Life's WCAG Playground. The existing Air page is unchanged except for one entry button. The full
-specification is in [TERRITORY_SPEC.md](TERRITORY_SPEC.md), and the artifact reference is in
-[artifacts/README.md](artifacts/README.md).
+specification is in [TERRITORY_SPEC.md](TERRITORY_SPEC.md), and the original artifact is at
+[claude.ai](https://claude.ai/artifact/KqYTq64nXwyhssAW7dJUmg).
 
 ## The existing Air page (verified 2026-12-03; keep it as it is)
 

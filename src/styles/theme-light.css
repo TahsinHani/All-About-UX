@@ -1,0 +1,237 @@
+/* Light theme. Applies only when <html data-theme="light"> (set by the header switch, see
+   src/theme/theme.js). Nothing here changes the dark theme: every rule is under
+   [data-theme="light"], and it mostly re-points the same tokens the dark theme uses.
+
+   The roles stay the same as in the dark theme: --earth-900 is the page, --earth-800 a raised
+   surface, --earth-700/600 quieter fills, --parchment the main text. Accents are darker here so they
+   pass 4.5:1 as text on the page and with white text on top of them (--on-accent). */
+
+/* ---- Site tokens ---- */
+:root[data-theme="light"] {
+  color-scheme: light;
+  --earth-900: #f7f4ec;
+  --earth-800: #fffdf8;
+  --earth-700: #efe9dc;
+  --earth-600: #e2dac9;
+  --earth-line: #cbc1ab;
+  --parchment: #1f1d17;
+  --parchment-dim: #4a463b;
+  --parchment-mute: #5f5a4d;
+  --air: #1d7461;
+  --water: #145f96;
+  --fire: #b03d12;
+  --life: #3b6e1c;
+  --balance: #7d6418;
+  --ok: #17663a;
+  --bad: #a8231b;
+  --partial: #7c4a00;
+}
+
+/* ---- Territory palettes: light, tinted toward each element ---- */
+[data-theme="light"] .territory {
+  --t-bg: var(--earth-900);
+  --t-bg-alt: #f0ebdf;
+  --text-soft: var(--parchment-dim);
+  --text-faint: var(--parchment-mute);
+  --text-strong: #2b2820;
+  --text-heading: #1a1812;
+  --on-accent: #fff;
+  --code-text: #6e5810;
+  --code-bg: #ede6d4;
+  --zone-tint: color-mix(in srgb, var(--accent) 7%, #fff);
+}
+[data-theme="light"] .territory[data-element="air"] {
+  --earth-800: #fbfdfc;
+  --earth-700: #e0ece6;
+  --earth-600: #cfe0d8;
+  --earth-line: #b3cbc1;
+  --t-bg: #eef5f1;
+  --t-bg-alt: #e5efea;
+  --text-soft: #2c4a40;
+  --text-faint: #4a6459;
+  --text-strong: #183028;
+  --text-heading: #0f241d;
+  --on-accent: #fff;
+  --code-text: #14604e;
+  --code-bg: #e2eee8;
+  --zone-tint: #fff;
+}
+[data-theme="light"] .territory[data-element="water"] {
+  --earth-800: #fbfdff;
+  --earth-700: #dde8f3;
+  --earth-600: #cbdbeb;
+  --earth-line: #adc3d9;
+  --t-bg: #edf3f9;
+  --t-bg-alt: #e4edf6;
+  --text-soft: #2b4359;
+  --text-faint: #48607a;
+  --text-strong: #172c42;
+  --text-heading: #0e2236;
+  --on-accent: #fff;
+  --code-text: #12507f;
+  --code-bg: #e0eaf4;
+  --zone-tint: #fff;
+}
+[data-theme="light"] .territory[data-element="fire"] {
+  --earth-800: #fffbf8;
+  --earth-700: #f1e1d6;
+  --earth-600: #e6cfc0;
+  --earth-line: #d4b6a2;
+  --t-bg: #f9f0ea;
+  --t-bg-alt: #f4e7df;
+  --text-soft: #523a2c;
+  --text-faint: #6b5244;
+  --text-strong: #34221a;
+  --text-heading: #2a1a12;
+  --on-accent: #fff;
+  --code-text: #8f3410;
+  --code-bg: #f2e3d9;
+  --zone-tint: #fff;
+}
+[data-theme="light"] .territory[data-element="life"] {
+  --earth-800: #fcfdfa;
+  --earth-700: #e2ecd9;
+  --earth-600: #d2e1c6;
+  --earth-line: #b7cba8;
+  --t-bg: #f1f6ec;
+  --t-bg-alt: #e8f0e1;
+  --text-soft: #34482b;
+  --text-faint: #506345;
+  --text-strong: #1f2f18;
+  --text-heading: #16240f;
+  --on-accent: #fff;
+  --code-text: #35641a;
+  --code-bg: #e4eedc;
+  --zone-tint: #fff;
+}
+[data-theme="light"] .territory[data-element="earth"] {
+  --earth-800: #fffdf7;
+  --earth-700: #ede6d5;
+  --earth-600: #e0d7c2;
+  --earth-line: #cabfa4;
+  --t-bg: #f7f4ea;
+  --t-bg-alt: #f0ebde;
+  --text-soft: #4a4433;
+  --text-faint: #625b48;
+  --text-strong: #2b2719;
+  --text-heading: #221e12;
+  --on-accent: #fff;
+  --code-text: #6e5810;
+  --code-bg: #ede6d4;
+  --zone-tint: #fff;
+}
+
+/* ---- Right and wrong (shared exercises): the dark theme's pale greens and reds are too light ---- */
+[data-theme="light"] .choice.right {
+  background: color-mix(in srgb, var(--ok) 10%, var(--earth-800));
+  border-color: var(--ok);
+}
+[data-theme="light"] .choice.wrong {
+  background: color-mix(in srgb, var(--bad) 8%, var(--earth-800));
+  border-color: var(--bad);
+}
+[data-theme="light"] .feedback.good {
+  border-color: var(--ok);
+}
+[data-theme="light"] .feedback.bad {
+  border-color: var(--bad);
+}
+[data-theme="light"] .review li.miss b {
+  color: var(--bad);
+}
+[data-theme="light"] .review li.ok b {
+  color: var(--ok);
+}
+[data-theme="light"] .sv span,
+[data-theme="light"] .audit-checks {
+  color: var(--text-soft);
+}
+[data-theme="light"] .fx-opt.sel.best,
+[data-theme="light"] .fx-note.best,
+[data-theme="light"] .ct-case.ok,
+[data-theme="light"] .persona.in {
+  border-color: var(--ok);
+}
+[data-theme="light"] .fx-opt.sel.partial,
+[data-theme="light"] .fx-note.partial {
+  border-color: var(--partial);
+}
+[data-theme="light"] .fx-opt.sel.poor,
+[data-theme="light"] .fx-note.poor,
+[data-theme="light"] .persona.out {
+  border-color: var(--bad);
+}
+[data-theme="light"] .ct-ratio,
+[data-theme="light"] .persona.out .persona-status {
+  color: var(--bad);
+}
+[data-theme="light"] .ct-ratio.ok,
+[data-theme="light"] .ct-levels li.ok,
+[data-theme="light"] .kb-repair.on .cl-item span,
+[data-theme="light"] .persona.in .persona-status {
+  color: var(--ok);
+}
+[data-theme="light"] .ct-levels li.ok {
+  border-color: color-mix(in srgb, var(--ok) 50%, transparent);
+}
+[data-theme="light"] .km-th,
+[data-theme="light"] .km-tk,
+[data-theme="light"] .km-tension-mini .btn {
+  color: var(--fire);
+}
+[data-theme="light"] .km-tension-mini {
+  border-color: var(--fire);
+}
+[data-theme="light"] .kn:focus-visible .kn-ring,
+[data-theme="light"] .km-earth:focus-visible rect {
+  stroke: var(--parchment);
+}
+
+/* ---- WCAG Playground (Life): the artifact's own light-theme status and principle colours ---- */
+[data-theme="light"] .wp {
+  --wp-pass: #17663a;
+  --wp-pass-soft: #e3f3e8;
+  --wp-fail: #a8231b;
+  --wp-fail-soft: #fbe6e3;
+  --wp-warn: #7c4a00;
+  --wp-warn-soft: #fbefd9;
+  --wp-info: #1f4f8f;
+  --wp-info-soft: #e3edf9;
+  --wp-pP: #3a2fc9;
+  --wp-pO: #17663a;
+  --wp-pU: #7c4a00;
+  --wp-pR: #a8231b;
+}
+
+/* ---- UX Laws (Water): the artifact's own light-theme category colours ---- */
+[data-theme="light"] .lm {
+  --lm-wing-see: #3b5bdb;
+  --lm-wing-think: #7b4fd0;
+  --lm-wing-decide: #a86a00;
+  --lm-wing-feel: #c93d74;
+  --lm-wing-find: #12866e;
+}
+
+/* ---- Home: Water, Fire and Life are night scenes painted on dark backgrounds. They keep the
+   dark theme's tokens so their text stays readable; the Air scene is light in both themes. ---- */
+[data-theme="light"] :is(.tb-water, .tb-fire, .tb-life) {
+  --earth-900: #0c110f;
+  --earth-800: #121a16;
+  --earth-700: #1a2620;
+  --earth-600: #26362e;
+  --earth-line: #34483d;
+  --parchment: #ece5d3;
+  --parchment-dim: #b9b4a3;
+  --parchment-mute: #8f8c7e;
+  --air: #9fdcc8;
+  --water: #6cc0f5;
+  --fire: #ff7a45;
+  --life: #a3d977;
+  --balance: #d9c27a;
+  color: var(--parchment);
+}
+
+/* ---- Home: the Earth section's halo ---- */
+[data-theme="light"] .earth-sec {
+  background: radial-gradient(ellipse at 30% 50%, #e8e1cf, var(--earth-900) 65%);
+}

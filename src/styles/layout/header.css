@@ -86,7 +86,8 @@
 .menu-btn {
   display: none;
 }
-@media (width<=940px) {
+/* Short territory names from 1060px down: the full labels and the theme switch no longer fit. */
+@media (width<=1060px) {
   .nl-disc {
     display: none;
   }
@@ -160,5 +161,51 @@
   .nav-link {
     border-radius: var(--r-md);
     padding: 10px 12px;
+  }
+}
+
+/* ---- Light/dark theme switch (ThemeToggle.jsx) ---- */
+.theme-btn {
+  flex: none;
+  width: 48px;
+  height: 48px;
+  margin-left: calc(var(--s-2) - var(--s-5));
+  display: inline-grid;
+  place-items: center;
+  border: 1px solid var(--earth-line);
+  border-radius: 999px;
+  background: var(--earth-800);
+  color: var(--parchment);
+  cursor: pointer;
+  transition: background var(--dur-1);
+}
+.theme-btn:hover {
+  background: var(--earth-700);
+}
+/* The labelled row inside the phone menu. */
+.theme-btn-menu {
+  display: none;
+}
+@media (width<=720px) {
+  .nav-in > .theme-btn {
+    display: none;
+  }
+  .theme-btn-menu {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: calc(100% - 2 * var(--gutter));
+    height: auto;
+    min-height: 48px;
+    margin: 0 var(--gutter) 20px;
+    padding: 6px 16px 6px 12px;
+    border-radius: var(--r-md);
+    font-weight: 700;
+    text-align: left;
+  }
+  .theme-state {
+    margin-left: auto;
+    color: var(--parchment-mute);
+    font-weight: 400;
   }
 }

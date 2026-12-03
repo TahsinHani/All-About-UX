@@ -43,3 +43,6 @@
 
 /* UX Psychology Playground, the sub-area under Air */
 @import "./air-playground.css";
+
+/* Light theme: token overrides used only when the light theme is on; the dark theme is unchanged */
+@import "./theme-light.css";

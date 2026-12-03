@@ -3,7 +3,8 @@
 **Status (2026-12-03): UX Laws sub-area implemented** (`#water/laws…`), built from the owner's
 artifact and following Fire's Heuristics Lab pattern. The existing Water page is unchanged except
 for one entry button. The full specification is in [TERRITORY_SPEC.md](TERRITORY_SPEC.md), and the
-artifact reference is in [artifacts/README.md](artifacts/README.md).
+original artifact is at
+[claude.ai](https://claude.ai/artifact/5NS3vaBDAXx4wBachJKSqe).
 
 ## The existing Water page (verified 2026-12-03; keep it as it is)
 

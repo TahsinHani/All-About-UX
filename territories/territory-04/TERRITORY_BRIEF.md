@@ -3,8 +3,8 @@
 **Status (2026-12-03): WCAG Playground sub-area implemented** (`#life/wcag…`), built from the
 owner's artifact and following the pattern of Fire's Heuristics Lab and Water's UX Laws. The
 existing Life page is unchanged except for one entry button. The full specification is in
-[TERRITORY_SPEC.md](TERRITORY_SPEC.md), and the artifact reference is in
-[artifacts/README.md](artifacts/README.md).
+[TERRITORY_SPEC.md](TERRITORY_SPEC.md), and the original artifact is at
+[claude.ai](https://claude.ai/artifact/TwX98G3HtKvBxNwyviM8S7).
 
 ## The existing Life page (verified 2026-12-03; keep it as it is)
 

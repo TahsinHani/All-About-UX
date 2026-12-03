@@ -2,7 +2,7 @@
 
 The specification for the **UX Psychology Playground**, a sub-area of the Air territory at
 `#air/playground…`. It was built from the owner's Claude artifact "UX Psychology Playground" (see
-[artifacts/README.md](artifacts/README.md)), which was analysed once on 2026-12-03. Everything below
+[claude.ai](https://claude.ai/artifact/KqYTq64nXwyhssAW7dJUmg)), which was analysed once on 2026-12-03. Everything below
 records what the artifact does and how this site implements it. Changes from the artifact are listed
 in §5.3. The existing Air page is described in [TERRITORY_BRIEF.md](TERRITORY_BRIEF.md) and stays as
 it is.

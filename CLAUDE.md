@@ -40,7 +40,7 @@ Do not read these by default. Open one only when the task needs it.
 - [project-memory/GLOBAL_DESIGN_SYSTEM.md](project-memory/GLOBAL_DESIGN_SYSTEM.md): tokens, type, components, breakpoints, motion
 - [project-memory/DECISION_LOG.md](project-memory/DECISION_LOG.md): decisions and reasons. Add new ones at the bottom
 - [territories/territory-01/](territories/territory-01/TERRITORY_BRIEF.md): **Fire, COMPLETE** (brief plus implementation status)
-- `territories/territory-02…04/`: Air, Water and Life (brief, spec, `artifacts/`)
+- `territories/territory-02…04/`: Air, Water and Life (brief, spec; each links its original artifact)
 - [README.md](README.md): setup, deployment, folder map, "Adding an exercise"
 
 ## Commands
@@ -76,8 +76,8 @@ Save their reports in `reviews/`. Act only on findings the owner approves.
 
 ## Artifacts → requirements
 
-- The owner's original Claude Artifacts are the reference source. Put them in
-  `territories/territory-0N/artifacts/`.
+- The owner's original Claude Artifacts are the reference source. Link each one from its
+  territory's `TERRITORY_SPEC.md`; don't copy artifact files into the project.
 - Analyse each artifact **once**. Record the extracted requirements in that territory's
   `TERRITORY_SPEC.md` (the sub-area built from the artifact); `TERRITORY_BRIEF.md` describes the
   existing page and status (for Fire, the brief is the specification). Don't re-analyse an artifact

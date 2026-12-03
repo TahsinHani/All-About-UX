@@ -4,6 +4,7 @@ import { routeElement } from "../../router/routes";
 import { useRouter } from "../../router/useRouter";
 import { ElementGlyph } from "../ElementGlyph";
 import { Link } from "../Link";
+import { ThemeToggle } from "./ThemeToggle";
 
 export function SiteHeader() {
   const { route } = useRouter();
@@ -76,7 +77,9 @@ export function SiteHeader() {
               );
             })}
           </ul>
+          <ThemeToggle inMenu />
         </nav>
+        <ThemeToggle />
       </div>
     </header>
   );
