@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T00:00:00Z",
+  "title": "Design System: All About UX",
+  "extensions": {
+    "colorMeta": {
+      "atlas-gold": { "role": "primary", "displayName": "Atlas Gold", "canonical": "#d9c27a", "tonalRamp": ["oklch(15% 0.03 90)", "oklch(26% 0.05 90)", "oklch(37% 0.07 90)", "oklch(48% 0.09 90)", "oklch(60% 0.10 90)", "oklch(72% 0.10 90)", "oklch(83% 0.09 90)", "oklch(95% 0.03 90)"] },
+      "wind-mint": { "role": "secondary", "displayName": "Wind Mint", "canonical": "#9fdcc8", "tonalRamp": ["oklch(15% 0.03 170)", "oklch(26% 0.05 170)", "oklch(37% 0.07 170)", "oklch(48% 0.08 170)", "oklch(60% 0.09 170)", "oklch(72% 0.09 170)", "oklch(84% 0.07 170)", "oklch(95% 0.02 170)"] },
+      "river-blue": { "role": "secondary", "displayName": "River Blue", "canonical": "#6cc0f5", "tonalRamp": ["oklch(15% 0.04 240)", "oklch(26% 0.07 240)", "oklch(37% 0.10 240)", "oklch(48% 0.12 240)", "oklch(60% 0.13 240)", "oklch(72% 0.12 240)", "oklch(84% 0.08 240)", "oklch(95% 0.02 240)"] },
+      "ember-orange": { "role": "secondary", "displayName": "Ember Orange", "canonical": "#ff7a45", "tonalRamp": ["oklch(15% 0.05 40)", "oklch(26% 0.09 40)", "oklch(37% 0.13 40)", "oklch(48% 0.16 40)", "oklch(60% 0.18 40)", "oklch(72% 0.17 40)", "oklch(84% 0.09 40)", "oklch(95% 0.03 40)"] },
+      "leaf-green": { "role": "secondary", "displayName": "Leaf Green", "canonical": "#a3d977", "tonalRamp": ["oklch(15% 0.04 132)", "oklch(26% 0.07 132)", "oklch(37% 0.10 132)", "oklch(48% 0.12 132)", "oklch(60% 0.13 132)", "oklch(72% 0.14 132)", "oklch(84% 0.13 132)", "oklch(95% 0.04 132)"] },
+      "deep-soil": { "role": "neutral", "displayName": "Deep Soil", "canonical": "#0c110f", "tonalRamp": ["oklch(15% 0.01 165)", "oklch(24% 0.02 165)", "oklch(33% 0.03 165)", "oklch(43% 0.03 165)", "oklch(55% 0.03 165)", "oklch(68% 0.02 165)", "oklch(82% 0.01 165)", "oklch(95% 0.005 165)"] },
+      "parchment": { "role": "neutral", "displayName": "Parchment", "canonical": "#ece5d3", "tonalRamp": ["oklch(15% 0.01 90)", "oklch(26% 0.015 90)", "oklch(38% 0.02 90)", "oklch(50% 0.025 90)", "oklch(62% 0.025 90)", "oklch(74% 0.025 90)", "oklch(86% 0.025 90)", "oklch(95% 0.015 90)"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Page h1." },
+      "body": { "displayName": "Body", "purpose": "Running text, up to 68ch." }
+    },
+    "shadows": [
+      { "name": "hover-glow", "value": "0 8px 28px -10px var(--accent)", "purpose": "Filled button hover." },
+      { "name": "float", "value": "0 18px 40px -12px #000", "purpose": "Toast." },
+      { "name": "focus", "value": "0 0 0 3px #0c110f, 0 0 0 6px #ece5d3", "purpose": "Keyboard focus." }
+    ],
+    "motion": [
+      { "name": "ease", "value": "cubic-bezier(0.2, 0.7, 0.2, 1)", "purpose": "Default easing." },
+      { "name": "dur-1", "value": "0.16s", "purpose": "Hover and colour." },
+      { "name": "dur-2", "value": "0.32s", "purpose": "Transform and toast." },
+      { "name": "dur-3", "value": "0.7s", "purpose": "Meters." }
+    ],
+    "breakpoints": [
+      { "name": "stack", "value": "900px" },
+      { "name": "collapse", "value": "860px" },
+      { "name": "menu", "value": "720px" }
+    ]
+  },
+  "components": [
+    { "name": "Primary Button", "kind": "button", "refersTo": "button-primary", "description": "Main action.", "html": "<button class=\"ds-btn\">Explore the Earth</button>", "css": ".ds-btn{min-height:48px;padding:12px 22px;border:1.5px solid #d9c27a;border-radius:999px;background:#d9c27a;color:#0c110f;font:700 1rem Figtree,system-ui,sans-serif;cursor:pointer;transition:transform .16s,box-shadow .32s}.ds-btn:hover{transform:translateY(-1px);box-shadow:0 8px 28px -10px #d9c27a}.ds-btn:focus-visible{outline:none;box-shadow:0 0 0 3px #0c110f,0 0 0 6px #ece5d3}" },
+    { "name": "Ghost Button", "kind": "button", "refersTo": "button-ghost", "description": "Secondary action.", "html": "<button class=\"ds-ghost\">Begin in Air</button>", "css": ".ds-ghost{min-height:48px;padding:12px 22px;border:1.5px solid rgba(236,229,211,.4);border-radius:999px;background:transparent;color:#ece5d3;font:700 1rem Figtree,system-ui,sans-serif;cursor:pointer}.ds-ghost:hover{border-color:#ece5d3}.ds-ghost:focus-visible{outline:none;box-shadow:0 0 0 3px #0c110f,0 0 0 6px #ece5d3}" },
+    { "name": "Answer Choice", "kind": "button", "refersTo": "choice", "description": "Quiz and exercise answers.", "html": "<button class=\"ds-choice\">Fitts's Law</button>", "css": ".ds-choice{min-height:56px;width:100%;text-align:left;padding:14px 16px;border:1.5px solid #34483d;border-radius:12px;background:#1a2620;color:#ece5d3;font:400 1.0625rem/1.35 Figtree,system-ui,sans-serif;cursor:pointer}.ds-choice:hover{border-color:#d9c27a}.ds-choice:focus-visible{outline:none;box-shadow:0 0 0 3px #0c110f,0 0 0 6px #ece5d3}" },
+    { "name": "Panel", "kind": "card", "refersTo": "panel", "description": "Flat content surface.", "html": "<div class=\"ds-panel\">Round 1 of 4</div>", "css": ".ds-panel{padding:24px;border:1px solid #34483d;border-radius:20px;background:#121a16;color:#ece5d3;font:400 1.0625rem/1.6 Figtree,system-ui,sans-serif}" },
+    { "name": "Field", "kind": "input", "refersTo": "input", "description": "Labelled input.", "html": "<label class=\"ds-field\">Project name<input></label>", "css": ".ds-field{display:grid;gap:6px;color:#ece5d3;font:600 .9375rem Figtree,system-ui,sans-serif}.ds-field input{min-height:48px;padding:10px 12px;border:1.5px solid #34483d;border-radius:6px;background:#121a16;color:#ece5d3;font-size:16px}.ds-field input:focus-visible{outline:none;border-color:#d9c27a;box-shadow:0 0 0 3px #0c110f,0 0 0 6px #ece5d3}" },
+    { "name": "Navigation Link", "kind": "nav", "refersTo": "nav-link", "description": "Header territory link.", "html": "<a class=\"ds-nav\" href=\"#\">UX Laws</a>", "css": ".ds-nav{display:inline-flex;align-items:center;min-height:48px;padding:6px 14px;border-radius:999px;color:#b9b4a3;font:700 .95rem Figtree,system-ui,sans-serif;text-decoration:none}.ds-nav:hover{color:#ece5d3;background:#1a2620}.ds-nav:focus-visible{outline:none;box-shadow:0 0 0 3px #0c110f,0 0 0 6px #ece5d3}" }
+  ],
+  "narrative": {
+    "northStar": "The Elemental Atlas",
+    "overview": "The site is an atlas a visitor explores. Dark, earthy ground carries parchment text, and each territory is marked by one element accent. Depth is flat and tonal; controls are rounded and inviting.",
+    "keyCharacteristics": ["One system, tinted per element.", "Sora headings over a Figtree body.", "Flat surfaces separated by tone and 1px lines.", "Pill controls with 48px targets.", "Practical tasks with feedback, not pages of text alone."],
+    "rules": [
+      { "name": "The One Element Rule", "body": "A territory uses its own accent. Several accents appear together only where the elements are being compared or combined.", "section": "colors" },
+      { "name": "The Mute Floor Rule", "body": "Parchment Mute stays off Lichen Track: that pair measures 3.77:1.", "section": "colors" },
+      { "name": "The Flat-At-Rest Rule", "body": "In new work, add no resting shadow to a card or panel.", "section": "elevation" }
+    ],
+    "dos": ["Do theme with data-element and use --accent and existing tokens.", "Do keep surfaces flat at rest.", "Do keep 48px targets and the visible focus ring.", "Do pair colour with text or shape for any state.", "Do offer reduced-motion behaviour for new animation."],
+    "donts": ["Don't make it look like a generic SaaS landing page.", "Don't let a page become dry documentation with nothing to do or explore.", "Don't use childish gamification.", "Don't add a new hex value where a token exists.", "Don't restyle Fire or the Heuristics Lab without the owner asking."]
+  }
+}

@@ -54,3 +54,8 @@ New decisions go at the bottom, with the date, the decision, the reason and wher
 | D44 | Three Claude subagents review theory, design system, and visuals and accessibility. Their tools are limited to reading, and they may read across territories | Owner, 2026-12-03 (chose "AI specialists") | `.claude/agents/` |
 | D45 | Design-system and visual work is report first: nothing visual changes until the owner approves each item. Task coverage is audited before choosing which concepts get new tasks | Owner, 2026-12-03 | `reviews/` (when created) |
 | D46 | Removed the `docs/territories/territory-02…04/artifacts/` folders (each held only a README linking the artifact). The artifact links now sit in each territory's brief and spec. Supersedes the `artifacts/` part of D20 | Owner, 2026-12-03: remove unused artifacts; all artifacts are implemented | `docs/territories/`, `CLAUDE.md` |
+
+## 2026-12-04: Typefaces
+
+- Sora (headings) and Figtree (body) replace Fraunces and Manrope, chosen by the owner from rendered
+  options. The other refinement changes tried the same day were reverted at the owner's request.

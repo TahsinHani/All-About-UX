@@ -25,12 +25,9 @@
   text-decoration: none;
   display: flex;
 }
-.brand span {
-  color: var(--parchment);
-}
-.brand b {
-  color: var(--balance);
-  font-weight: 700;
+.logo {
+  max-width: 100%;
+  height: auto;
 }
 .nav-list {
   margin-left: auto;

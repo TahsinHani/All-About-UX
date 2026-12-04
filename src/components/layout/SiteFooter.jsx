@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useProgress } from "../../progress/useProgress";
-import { ElementGlyph } from "../ElementGlyph";
+import { Logo } from "../Logo";
 
 const SOURCES = [
   ["https://www.nngroup.com/articles/ten-usability-heuristics/", "Nielsen Norman Group"],
@@ -18,8 +18,7 @@ export function SiteFooter() {
       <div className="wrap foot-in">
         <div>
           <p className="foot-brand">
-            <ElementGlyph id="earth" size={22} />
-            {" All About UX — Earth"}
+            <Logo height={44} />
           </p>
           <p className="small muted">
             Four elements. One experience. An educational atlas built to practise what it teaches.

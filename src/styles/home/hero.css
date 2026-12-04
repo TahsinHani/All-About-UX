@@ -55,30 +55,6 @@
   justify-content: center;
   display: flex;
 }
-.element-strip {
-  margin: var(--s-8) 0 0;
-  justify-content: center;
-  gap: var(--s-2) 32px;
-  flex-wrap: wrap;
-  padding: 0;
-  list-style: none;
-  display: flex;
-}
-.element-strip li {
-  font-size: var(--t-sm);
-  color: var(--parchment-dim);
-  align-items: center;
-  gap: 8px;
-  display: flex;
-}
-.element-strip svg {
-  color: var(--accent);
-}
-.element-strip b {
-  color: var(--accent);
-  font-size: 1.0625rem;
-  font-weight: 700;
-}
 .stream {
   stroke-dasharray: 6 10;
   animation: 7s linear infinite flow;

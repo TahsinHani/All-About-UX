@@ -1,6 +1,10 @@
 export const ELEMENTS = {
   air: {
     id: "air",
+    card: {
+      tagline: "The element of understanding",
+      text: "Before an interaction, there is a person. Discover what moves the human mind.",
+    },
     name: "Air",
     discipline: "UX Psychology",
     theme: "The Human Mind",
@@ -20,6 +24,10 @@ export const ELEMENTS = {
   },
   water: {
     id: "water",
+    card: {
+      tagline: "The element of flow",
+      text: "Find the patterns beneath interaction, and design with the current—not against it.",
+    },
     name: "Water",
     discipline: "UX Laws",
     theme: "The Flow of Human Interaction",
@@ -39,6 +47,10 @@ export const ELEMENTS = {
   },
   fire: {
     id: "fire",
+    card: {
+      tagline: "The element of refinement",
+      text: "Turn friction into insight. Learn to see usability problems—and forge better solutions.",
+    },
     name: "Fire",
     discipline: "UX Heuristics",
     theme: "The Art of Usability",
@@ -58,6 +70,10 @@ export const ELEMENTS = {
   },
   life: {
     id: "life",
+    card: {
+      tagline: "The element of inclusion",
+      text: "A world is only whole when everyone belongs. Make inclusion part of every decision.",
+    },
     name: "Life",
     discipline: "WCAG Accessibility",
     theme: "The Connection Between Everyone and Everything",

@@ -353,20 +353,20 @@ export function KnowledgeMap() {
                     <text
                       x={layout.head[0] + 56}
                       y={layout.head[1]}
-                      fontFamily="Fraunces"
+                      style={{ fontFamily: "var(--font-display)" }}
                       fontSize="30"
                       fontWeight="600"
                       fill={ELEMENT_COLORS[id]}
                     >
                       {ELEMENTS[id].name}
-                      <tspan fontFamily="Manrope" fontSize="17" fill="#b9b4a3" dx="12">
+                      <tspan style={{ fontFamily: "var(--font-body)" }} fontSize="17" fill="#b9b4a3" dx="12">
                         {ELEMENTS[id].discipline}
                       </tspan>
                     </text>
                     <text
                       x={layout.head[0] + 56}
                       y={layout.head[1] + 26}
-                      fontFamily="Manrope"
+                      style={{ fontFamily: "var(--font-body)" }}
                       fontSize="15"
                       fontStyle="italic"
                       fill="#8f8c7e"
@@ -444,7 +444,7 @@ export function KnowledgeMap() {
                 x="500"
                 y="495"
                 textAnchor="middle"
-                fontFamily="Fraunces"
+                style={{ fontFamily: "var(--font-display)" }}
                 fontSize="17"
                 fill="#d9c27a"
               >
@@ -565,7 +565,7 @@ export function KnowledgeMap() {
                     x={concept.x}
                     y={concept.y + 6}
                     textAnchor="middle"
-                    fontFamily="Manrope"
+                    style={{ fontFamily: "var(--font-body)" }}
                     fontWeight="700"
                     fontSize="17"
                     fill={isSelected ? "#0c110f" : "#ece5d3"}

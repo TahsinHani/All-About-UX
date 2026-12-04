@@ -1,7 +1,6 @@
-import { ElementGlyph } from "../../components/ElementGlyph";
+import { Logo } from "../../components/Logo";
 import { Link } from "../../components/Link";
 import { ScrollLink } from "../../components/ScrollLink";
-import { ELEMENTS, ELEMENT_ORDER } from "../../data/elements";
 import { Arrow } from "../../components/ui";
 
 export function Hero() {
@@ -13,21 +12,6 @@ export function Hero() {
         preserveAspectRatio="xMidYMax slice"
         aria-hidden="true"
       >
-        <defs>
-          <radialGradient id="limb" cx="50%" cy="0%" r="70%">
-            <stop offset="0" stopColor="#26362e" />
-            <stop offset="1" stopColor="#0c110f" />
-          </radialGradient>
-          <linearGradient id="rim" x1="0" x2="1">
-            <stop offset="0" stopColor="#9fdcc8" />
-            <stop offset=".33" stopColor="#6cc0f5" />
-            <stop offset=".66" stopColor="#ff7a45" />
-            <stop offset="1" stopColor="#a3d977" />
-          </linearGradient>
-          <filter id="haze">
-            <feGaussianBlur stdDeviation="14" />
-          </filter>
-        </defs>
         <g fill="#ece5d3">
           {Array.from(
             {
@@ -127,30 +111,10 @@ export function Hero() {
             />
           ))}
         </g>
-        <ellipse
-          cx="720"
-          cy="1560"
-          rx="1020"
-          ry="820"
-          fill="url(#rim)"
-          opacity=".5"
-          filter="url(#haze)"
-        />
-        <ellipse cx="720" cy="1566" rx="1000" ry="800" fill="url(#limb)" />
-        <ellipse
-          cx="720"
-          cy="1566"
-          rx="1000"
-          ry="800"
-          fill="none"
-          stroke="url(#rim)"
-          strokeWidth="2.5"
-        />
       </svg>
       <div className="wrap opening-in">
         <p className="eyebrow">
-          <ElementGlyph id="earth" size={26} />
-          {" All About UX"}
+          <Logo height={64} />
         </p>
         <h1 id="hero-h">
           Four Elements.
@@ -175,14 +139,6 @@ export function Hero() {
             Begin in Air
           </Link>
         </div>
-        <ul className="element-strip" aria-label="The four elements">
-          {ELEMENT_ORDER.map((id) => (
-            <li key={id} data-element={id}>
-              <ElementGlyph id={id} size={32} />
-              <b>{ELEMENTS[id].discipline}</b>
-            </li>
-          ))}
-        </ul>
       </div>
     </section>
   );

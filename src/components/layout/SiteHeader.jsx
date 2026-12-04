@@ -4,6 +4,7 @@ import { routeElement } from "../../router/routes";
 import { useRouter } from "../../router/useRouter";
 import { ElementGlyph } from "../ElementGlyph";
 import { Link } from "../Link";
+import { Logo } from "../Logo";
 import { ThemeToggle } from "./ThemeToggle";
 
 export function SiteHeader() {
@@ -32,11 +33,7 @@ export function SiteHeader() {
     >
       <div className="nav-in">
         <Link to="home" className="brand" aria-current={route === "home" ? "page" : undefined}>
-          <ElementGlyph id="earth" size={30} />
-          <span>
-            {"All About "}
-            <b>UX</b>
-          </span>
+          <Logo height={44} />
         </Link>
         <button
           className="menu-btn"

@@ -212,25 +212,6 @@
   --lm-wing-find: #12866e;
 }
 
-/* ---- Home: Water, Fire and Life are night scenes painted on dark backgrounds. They keep the
-   dark theme's tokens so their text stays readable; the Air scene is light in both themes. ---- */
-[data-theme="light"] :is(.tb-water, .tb-fire, .tb-life) {
-  --earth-900: #0c110f;
-  --earth-800: #121a16;
-  --earth-700: #1a2620;
-  --earth-600: #26362e;
-  --earth-line: #34483d;
-  --parchment: #ece5d3;
-  --parchment-dim: #b9b4a3;
-  --parchment-mute: #8f8c7e;
-  --air: #9fdcc8;
-  --water: #6cc0f5;
-  --fire: #ff7a45;
-  --life: #a3d977;
-  --balance: #d9c27a;
-  color: var(--parchment);
-}
-
 /* ---- Home: the Earth section's halo ---- */
 [data-theme="light"] .earth-sec {
   background: radial-gradient(ellipse at 30% 50%, #e8e1cf, var(--earth-900) 65%);
