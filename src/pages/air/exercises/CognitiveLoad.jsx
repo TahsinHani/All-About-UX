@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { LOAD_MAX, LOAD_PARTS } from "../../../data/air/load";
-import { useProgress } from "../../../progress/useProgress";
+import { useProgress } from "../../../app/progress/useProgress";
 import { Feedback } from "../../../components/ui";
 
 // Top-to-bottom order of the parts on the mock screen.

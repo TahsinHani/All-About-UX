@@ -1,5 +1,5 @@
 // Page names for the Heuristics Lab, used for the document title and the Lab's own navigation.
-import { LAB_ROOT } from "../../../router/routes";
+import { LAB_ROOT } from "../../../app/router/routes";
 import { heuristic } from "./labUtils";
 
 const TITLES = {

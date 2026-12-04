@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { A11Y_AUDIT, A11Y_AUDIT_CHECKS } from "../../../data/life/audit";
-import { useProgress } from "../../../progress/useProgress";
+import { useProgress } from "../../../app/progress/useProgress";
 import { AuditProduct, AuditReport, AuditRow } from "../../../components/exercises/Audit";
 import { Field } from "../../../components/ui";
 

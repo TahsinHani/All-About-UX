@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { INCLUSIVE_DECISIONS, PERSONAS } from "../../../data/life/inclusive";
-import { useProgress } from "../../../progress/useProgress";
+import { useProgress } from "../../../app/progress/useProgress";
 
 const VERDICT = { best: "Inclusive. ", partial: "Partly inclusive. ", poor: "Excludes people. " };
 

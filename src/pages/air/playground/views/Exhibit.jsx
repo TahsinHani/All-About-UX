@@ -1,6 +1,6 @@
 import { Link } from "../../../../components/Link";
 import { CATEGORIES, CONCEPTS } from "../../../../data/air/playground/content";
-import { useRouter } from "../../../../router/useRouter";
+import { useRouter } from "../../../../app/router/useRouter";
 import { Btn, Dot, Eyebrow, PLink } from "../components/ui";
 import { DEMOS } from "../demos";
 import { BY_ID, pg, rot, stateOf, surpriseId } from "../playgroundData";

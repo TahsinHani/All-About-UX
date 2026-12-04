@@ -207,7 +207,7 @@ page; a finished result is kept.
 | `src/pages/air/playground/games/`                   | MindReader, DecisionTrap                                                                                                           |
 | `src/data/air/playground/`                          | `content.js`, `pages.js`                                                                                                           |
 | `src/styles/sub-areas/air-playground.css`                     | All styles, scoped under `.ap` with `ap-` classes; imported last in `styles/index.css`                                             |
-| Also changed                                        | `router/routes.js` (`PLAYGROUND_ROOT`, `isPlaygroundRoute`), `App.jsx` (the lazy page), `pages/air/AirPage.jsx` (the entry button) |
+| Also changed                                        | `app/router/routes.js` (`PLAYGROUND_ROOT`, `isPlaygroundRoute`), `app/App.jsx` (the lazy page), `pages/air/AirPage.jsx` (the entry button) |
 
 ### 5.2 Technique
 

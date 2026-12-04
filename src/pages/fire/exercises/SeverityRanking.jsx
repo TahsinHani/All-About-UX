@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { SEVERITY_PROBLEMS } from "../../../data/fire/severity";
 import { SEVERITY_SCALE } from "../../../data/heuristics";
-import { useProgress } from "../../../progress/useProgress";
+import { useProgress } from "../../../app/progress/useProgress";
 import { Feedback } from "../../../components/ui";
 
 export function SeverityRanking() {

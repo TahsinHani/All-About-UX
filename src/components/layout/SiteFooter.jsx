@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { useProgress } from "../../progress/useProgress";
+import { useProgress } from "../../app/progress/useProgress";
 import { Logo } from "../Logo";
 
 const SOURCES = [

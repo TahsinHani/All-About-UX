@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { SR_VERSIONS } from "../../../data/life/screenReader";
-import { useProgress } from "../../../progress/useProgress";
+import { useProgress } from "../../../app/progress/useProgress";
 import { Arrow } from "../../../components/ui";
 
 const VERSION_IDS = Object.keys(SR_VERSIONS);

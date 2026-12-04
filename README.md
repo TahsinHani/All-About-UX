@@ -14,7 +14,8 @@ npm run dev       # local dev server with hot reload
 npm run build     # production build into dist/
 npm run preview   # serve the production build locally
 npm run lint      # ESLint
-npm run format    # Prettier
+npm run format    # Prettier: format the source
+npm run format:check  # Prettier: report unformatted files, change nothing
 ```
 
 ## Deploying to GitHub Pages
@@ -47,17 +48,14 @@ docs/                       Project documentation (see CLAUDE.md)
   territories/              One folder per territory: brief, spec, implementation status
 src/
   main.jsx                  Entry point: mounts <App /> and loads the styles
-  App.jsx                   Providers, page shell (header, main, footer) and page switching
-  router/                   Hash-based routing (#home, #air, #water, #fire, #life, #balance)
-    routes.js               Route list, hash parsing, link hrefs
-    RouterContext.js
-    RouterProvider.jsx
-    useRouter.js
-  progress/                 Fragments and badges the visitor earns, saved in localStorage
-    ProgressContext.js
-    ProgressProvider.jsx
-    useProgress.js
-  theme/theme.js            Light/dark theme: the saved choice and useTheme()
+  app/                      App-wide plumbing, used by every page
+    App.jsx                 Providers, page shell (header, main, footer) and page switching
+    router/                 Hash-based routing (#home, #air, #water, #fire, #life, #balance)
+      routes.js             Route list, hash parsing, link hrefs
+      RouterContext.js, RouterProvider.jsx, useRouter.js
+    progress/               Fragments and badges the visitor earns, saved in localStorage
+      ProgressContext.js, ProgressProvider.jsx, useProgress.js
+    theme/theme.js          Light/dark theme: the saved choice and useTheme()
   components/               Reusable UI
     layout/                 SiteHeader, ThemeToggle, SiteFooter, Announcer (toast + screen-reader live region)
     territory/              Shared territory page layout: TerritoryPage, TerritorySection, TerritoryArt
@@ -72,7 +70,7 @@ src/
     air/                    Air page; its own exercises in air/exercises/
       playground/           UX Psychology Playground (#air/playground): exhibits, experiments, games, notebook
     water/                  Water page and exercises
-      museum/               UX Laws (#water/laws): exhibits, experiments, games, map, search
+      ux-laws/              UX Laws (#water/laws): exhibits, experiments, games, map, search
     fire/                   Fire page and exercises
       lab/                  Heuristics Lab (#fire/lab): lessons, experiments, games, map, notebook
     life/                   Life page and exercises
@@ -84,7 +82,7 @@ src/
     air/, water/, fire/, life/, balance/
                             Each has page.js (page text and section order) plus exercise content
     fire/lab/content.js     Heuristics Lab text: lessons, mysteries, games, achievements
-    water/museum/           UX Laws data: exhibits, categories, connections, games
+    water/ux-laws/          UX Laws data: exhibits, categories, connections, games
     life/wcag/              WCAG Playground data: 86 criteria, page text, Detective and Match-Up
     air/playground/         UX Psychology Playground data: 24 concepts, experiments, games, ethics
   hooks/                    usePrefersReducedMotion

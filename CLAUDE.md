@@ -49,7 +49,7 @@ Do not read these by default. Open one only when the task needs it.
 npm run dev      # Vite dev server
 npm run build    # into dist/ (do not commit dist/)
 npm run lint     # ESLint. Must pass: CI runs it before build
-npm run format   # Prettier, printWidth 100
+npm run format   # Prettier, printWidth 100 (format:check only reports)
 ```
 
 There are no tests and no test framework.
@@ -92,7 +92,7 @@ Save their reports in `reviews/`. Act only on findings the owner approves.
   minimal, targeted changes.
 - Verify with `npm run lint` and a build. Don't repeat checks that have already passed.
 - Content (text, questions, scenarios) lives in `src/data/`. Edit wording there, not in components.
-- Routing is hash-based (`#air`, `#fire/lab/03`). Add routes in `src/router/routes.js`. No router library.
+- Routing is hash-based (`#air`, `#fire/lab/03`). Add routes in `src/app/router/routes.js`. No router library.
 - Theme with `data-element="air|water|fire|life|earth"`, which sets `--accent`. Use tokens
   from `src/styles/tokens.css`; do not add new hex values when a token exists.
 - New CSS files must be imported in `src/styles/index.css`, keeping the cascade order.

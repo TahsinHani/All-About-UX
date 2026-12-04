@@ -1,4 +1,4 @@
-import { setTheme, useTheme } from "../../theme/theme";
+import { setTheme, useTheme } from "../../app/theme/theme";
 
 /**
  * The light/dark switch: one toggle button, pressed when the light theme is on.

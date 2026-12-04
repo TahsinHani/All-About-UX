@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { AUDIT_QUESTIONS, SAMPLE_AUDIT } from "../../../data/fire/audit";
 import { HEURISTICS, SEVERITY_SCALE } from "../../../data/heuristics";
-import { useProgress } from "../../../progress/useProgress";
+import { useProgress } from "../../../app/progress/useProgress";
 import { AuditProduct, AuditReport, AuditRow } from "../../../components/exercises/Audit";
 import { Field } from "../../../components/ui";
 

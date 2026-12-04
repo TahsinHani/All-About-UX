@@ -1,5 +1,5 @@
 import { useRef, useState } from "react";
-import { useProgress } from "../../progress/useProgress";
+import { useProgress } from "../../app/progress/useProgress";
 import { Arrow, Feedback, Meter } from "../ui";
 
 /**

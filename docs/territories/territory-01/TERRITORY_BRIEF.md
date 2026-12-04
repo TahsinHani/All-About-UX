@@ -167,5 +167,5 @@ These are documented so later territories can match Fire if the owner wants that
 
 `pages/fire/FirePage.jsx`, `ForgeArt.jsx`, `exercises/` (7) · `pages/fire/lab/**` (35 files) ·
 `data/heuristics.js`, `data/fire/**` · `styles/sub-areas/fire-lab.css` plus the exercise CSS (`codex`,
-`detective`, `quiz`, `fix-interface`, `severity`, `before-after`, `audit`) · `router/routes.js`
-(`LAB_ROOT`, `LAB_PAGES`) · `App.jsx` (lazy import).
+`detective`, `quiz`, `fix-interface`, `severity`, `before-after`, `audit`) · `app/router/routes.js`
+(`LAB_ROOT`, `LAB_PAGES`) · `app/App.jsx` (lazy import).

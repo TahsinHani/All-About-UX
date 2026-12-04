@@ -11,13 +11,13 @@ application files were changed while writing these docs.
   [Life spec](../territories/territory-04/TERRITORY_SPEC.md) and the [Water spec](../territories/territory-03/TERRITORY_SPEC.md).
 - **Completed:** Fire, including the Heuristics Lab (`docs/territories/territory-01/`). Preserve it exactly.
 - **Waiting:** no territory awaits artifacts now. Air, Water and Life await the owner's review.
-- **App code changed by Claude so far:** the UX Laws sub-area (new files under `src/pages/water/museum/`,
-  `src/data/water/museum/` and `src/styles/sub-areas/water-laws.css`), plus small additions to `routes.js`, `App.jsx`,
+- **App code changed by Claude so far:** the UX Laws sub-area (new files under `src/pages/water/ux-laws/`,
+  `src/data/water/ux-laws/` and `src/styles/sub-areas/water-laws.css`), plus small additions to `routes.js`, `app/App.jsx`,
   `WaterPage.jsx` (entry button) and `styles/index.css`; the WCAG Playground sub-area (new files under
   `src/pages/life/wcag/`, `src/data/life/wcag/` and `src/styles/sub-areas/life-wcag.css`), plus small additions to
-  `routes.js`, `App.jsx`, `LifePage.jsx` (entry button) and `styles/index.css`; the UX Psychology
+  `routes.js`, `app/App.jsx`, `LifePage.jsx` (entry button) and `styles/index.css`; the UX Psychology
   Playground sub-area (new files under `src/pages/air/playground/`, `src/data/air/playground/` and
-  `src/styles/sub-areas/air-playground.css`), plus small additions to `routes.js`, `App.jsx`, `AirPage.jsx`
+  `src/styles/sub-areas/air-playground.css`), plus small additions to `routes.js`, `app/App.jsx`, `AirPage.jsx`
   (entry button) and `styles/index.css`.
 - **Where things are:** concept and architecture in [PROJECT_OVERVIEW](PROJECT_OVERVIEW.md);
   decisions in [DECISION_LOG](DECISION_LOG.md); tokens and UI in [GLOBAL_DESIGN_SYSTEM](GLOBAL_DESIGN_SYSTEM.md);

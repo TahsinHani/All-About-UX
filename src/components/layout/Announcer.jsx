@@ -1,4 +1,4 @@
-import { useProgress } from "../../progress/useProgress";
+import { useProgress } from "../../app/progress/useProgress";
 import { ElementGlyph } from "../ElementGlyph";
 
 export function Announcer() {

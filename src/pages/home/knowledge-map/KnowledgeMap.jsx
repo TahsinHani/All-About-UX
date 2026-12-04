@@ -12,9 +12,9 @@ import {
   TENSIONS,
 } from "../../../data/knowledgeMap";
 import { usePrefersReducedMotion } from "../../../hooks/usePrefersReducedMotion";
-import { useProgress } from "../../../progress/useProgress";
-import { routeHref } from "../../../router/routes";
-import { useRouter } from "../../../router/useRouter";
+import { useProgress } from "../../../app/progress/useProgress";
+import { routeHref } from "../../../app/router/routes";
+import { useRouter } from "../../../app/router/useRouter";
 import { MapPanel } from "./MapPanel";
 
 const TERRITORY_LAYOUT = {
@@ -359,7 +359,12 @@ export function KnowledgeMap() {
                       fill={ELEMENT_COLORS[id]}
                     >
                       {ELEMENTS[id].name}
-                      <tspan style={{ fontFamily: "var(--font-body)" }} fontSize="17" fill="#b9b4a3" dx="12">
+                      <tspan
+                        style={{ fontFamily: "var(--font-body)" }}
+                        fontSize="17"
+                        fill="#b9b4a3"
+                        dx="12"
+                      >
                         {ELEMENTS[id].discipline}
                       </tspan>
                     </text>

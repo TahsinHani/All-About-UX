@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { ELEMENTS, ELEMENT_ORDER } from "../../data/elements";
-import { routeElement } from "../../router/routes";
-import { useRouter } from "../../router/useRouter";
+import { routeElement } from "../../app/router/routes";
+import { useRouter } from "../../app/router/useRouter";
 import { ElementGlyph } from "../ElementGlyph";
 import { Link } from "../Link";
 import { Logo } from "../Logo";

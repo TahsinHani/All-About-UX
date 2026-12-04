@@ -1,5 +1,5 @@
 import { PRINCIPLES } from "../../../../data/life/wcag/content";
-import { useRouter } from "../../../../router/useRouter";
+import { useRouter } from "../../../../app/router/useRouter";
 import { Lvl, MTag, MasteryBlock, PageHead, Term, WLink } from "../components/ui";
 import { DECK_KEY, FLASHCARDS_KEY, newFlashcards } from "../games/sessions";
 import { setKept, useLearning } from "../state/wcagStore";

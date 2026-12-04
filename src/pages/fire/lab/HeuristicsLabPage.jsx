@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 import { Link } from "../../../components/Link";
-import { useRouter } from "../../../router/useRouter";
+import { useRouter } from "../../../app/router/useRouter";
 import { lab } from "./labUtils";
 import { labPage, labSection, labTitle } from "./labPages";
 import { LabProvider } from "./state/LabProvider";

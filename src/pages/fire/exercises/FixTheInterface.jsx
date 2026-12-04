@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { FIX_DECISIONS } from "../../../data/fire/fixInterface";
-import { useProgress } from "../../../progress/useProgress";
+import { useProgress } from "../../../app/progress/useProgress";
 import { Feedback } from "../../../components/ui";
 
 export function FixTheInterface() {

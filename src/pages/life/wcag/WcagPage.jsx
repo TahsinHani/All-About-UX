@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Link } from "../../../components/Link";
 import { FOOTER_NAV, MAIN_NAV, PAGE_SECTION, SOURCES } from "../../../data/life/wcag/content";
-import { useRouter } from "../../../router/useRouter";
+import { useRouter } from "../../../app/router/useRouter";
 import { Seg, WLink } from "./components/ui";
 import { Detective } from "./games/Detective";
 import { Flashcards } from "./games/Flashcards";

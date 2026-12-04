@@ -1,5 +1,5 @@
-import { routeHref } from "../router/routes";
-import { useRouter } from "../router/useRouter";
+import { routeHref } from "../app/router/routes";
+import { useRouter } from "../app/router/useRouter";
 
 export function Link({ to, onClick, ...rest }) {
   const { go } = useRouter();

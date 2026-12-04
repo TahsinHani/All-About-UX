@@ -1,7 +1,7 @@
 import { ElementGlyph } from "../../components/ElementGlyph";
 import { Link } from "../../components/Link";
 import { ELEMENTS, ELEMENT_ORDER } from "../../data/elements";
-import { useProgress } from "../../progress/useProgress";
+import { useProgress } from "../../app/progress/useProgress";
 import { Arrow } from "../../components/ui";
 
 export function TerritoryList() {

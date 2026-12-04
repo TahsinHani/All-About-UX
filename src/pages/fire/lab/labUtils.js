@@ -1,6 +1,6 @@
 // Small helpers shared by the Heuristics Lab pages.
 import { H } from "../../../data/fire/lab/content";
-import { LAB_ROOT } from "../../../router/routes";
+import { LAB_ROOT } from "../../../app/router/routes";
 
 /** Route for a Lab page: lab() → "fire/lab", lab("map") → "fire/lab/map", lab("03") → lesson 03. */
 export const lab = (page) => (page ? `${LAB_ROOT}/${page}` : LAB_ROOT);

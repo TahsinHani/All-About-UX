@@ -27,7 +27,7 @@ no analytics code. The only external requests are Google Fonts and the outbound 
 | UI         | React `^19.3.1`, `react-dom` `^19.3.1`. Function components and hooks, plain JSX (no TypeScript) |
 | Build      | Vite `^8.4.1` with `@vitejs/plugin-react` `^6.3.1`, `base: "./"` (relative asset paths)        |
 | Styling    | Plain CSS with custom properties. No preprocessor, CSS-in-JS or utility framework              |
-| Routing    | Custom hash router (`src/router/`). No router dependency                                        |
+| Routing    | Custom hash router (`src/app/router/`). No router dependency                                        |
 | State      | React Context: `ProgressProvider` (site-wide) and `LabProvider` (Heuristics Lab), plus `localStorage` |
 | Lint/format | ESLint 10 (flat config: js recommended, react-hooks, react-refresh), Prettier 3 (`printWidth: 100`) |
 | Fonts      | Google Fonts: Fraunces (display), Manrope (body)                                               |
@@ -40,13 +40,13 @@ There are only two runtime dependencies: `react` and `react-dom`.
 
 1. `index.html` holds the meta tags, the theme colour `#0f1512`, the font links and `<div id="root">`. It loads `/src/main.jsx`.
 2. `src/main.jsx` calls `createRoot(...).render(<StrictMode><App/></StrictMode>)` and imports `styles/index.css`.
-3. `src/App.jsx` wraps the app in `RouterProvider` and then `ProgressProvider`. `AppShell` renders:
+3. `src/app/App.jsx` wraps the app in `RouterProvider` and then `ProgressProvider`. `AppShell` renders:
    the skip link, `SiteHeader`, `<main id="main" tabIndex=-1 data-element=…>` holding the page,
    `SiteFooter` and `Announcer`.
    - When the route changes, it sets `document.title`, scrolls to the top instantly and focuses `<main>`. This is skipped on the first render.
    - The four sub-areas (Heuristics Lab, UX Laws, WCAG Playground, UX Psychology Playground) are each loaded with `React.lazy` as separate chunks.
 
-## 4. Routes (hash-based, `src/router/routes.js`)
+## 4. Routes (hash-based, `src/app/router/routes.js`)
 
 | Hash                                | Page                                       |
 | ----------------------------------- | ------------------------------------------ |
@@ -76,7 +76,7 @@ See the folder map in [README.md](../../README.md). In summary:
 - `pages/<element>/`: the page file and `exercises/`. `pages/fire/lab/` is the Heuristics Lab.
 - `pages/home/knowledge-map/`: the interactive concept map on the home page.
 - `data/`: all text content (see §7).
-- `progress/`, `router/`, `hooks/usePrefersReducedMotion.js`, `utils/contrast.js`
+- `app/progress/`, `app/router/`, `hooks/usePrefersReducedMotion.js`, `utils/contrast.js`
   (WCAG contrast maths) and `utils/seededShuffle.js`.
 - `styles/`: see [GLOBAL_DESIGN_SYSTEM.md](GLOBAL_DESIGN_SYSTEM.md).
 - `assets/elements/`: PNG glyphs for air, water, fire and life. Earth's glyph is an inline SVG.

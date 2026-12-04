@@ -16,8 +16,9 @@ file describes what UX Laws is and how it behaves.
 - **FR-2:** UX Laws lives under `#water/laws`. The site header highlights Water, and `<main>`
   carries `data-element="water"`.
 - **FR-3:** The product is called **"UX Laws"** wherever users can see it. The word "Museum" never
-  appears in visible text (owner's instruction, 2026-12-03). Internal code names (`museum`,
-  `MuseumPage`, `lm-`) are not visible to users.
+  appears in visible text (owner's instruction, 2026-12-03). Internal code names (the `ux-laws`
+  folders, `UxLawsPage`, the `lm-` class prefix and the saved-progress key `aaux.water.museum.v1`)
+  are not visible to users.
 - **FR-4:** UX Laws is loaded only when visited (a lazy chunk), like the Heuristics Lab.
 
 ### 1.2 Routes
@@ -178,21 +179,21 @@ achievements.
 ## 5. Implementation notes
 
 - **Code:**
-  - `src/pages/water/museum/`:
-    - `MuseumPage.jsx` is the shell: bar, footer, search, toasts and routing.
-    - `museumPaths.js` holds paths and titles.
-    - `museumData.js` holds helpers.
+  - `src/pages/water/ux-laws/`:
+    - `UxLawsPage.jsx` is the shell: bar, footer, search, toasts and routing.
+    - `uxLawsPaths.js` holds paths and titles.
+    - `uxLawsData.js` holds helpers.
     - `views/` has the pages.
     - `exhibits/` has the 12 flagships, registered in `exhibits/index.js`.
     - `games/` has the 4 games, registered in `games/index.js`.
     - `components/` holds `ui.jsx`, `icons.jsx` (inline Lucide shapes, ISC), `fastTap.js`,
       `TapButton.jsx` and `clock.js`.
-    - `state/` holds `museumStore.js` (an external store with useSyncExternalStore) and
+    - `state/` holds `uxLawsStore.js` (an external store with useSyncExternalStore) and
       `achievements.js`.
-  - Routing is in `src/router/routes.js` (`MUSEUM_ROOT`, `isMuseumRoute`). The lazy load is in
-    `src/App.jsx`. The entry button is in `src/pages/water/WaterPage.jsx`.
+  - Routing is in `src/app/router/routes.js` (`UX_LAWS_ROOT`, `isUxLawsRoute`). The lazy load is in
+    `src/app/App.jsx`. The entry button is in `src/pages/water/WaterPage.jsx`.
 - **Content:**
-  - `src/data/water/museum/`: `exhibits.js`, `wings.js`, `connections.js` and `games.js`, all
+  - `src/data/water/ux-laws/`: `exhibits.js`, `wings.js`, `connections.js` and `games.js`, all
     extracted from the artifact.
   - The text of each experiment and game (rounds, cases, situations, mock-ups) lives inside its
     component, as in the Water page's existing Fitts, Hick, Jakob and Gestalt exercises.

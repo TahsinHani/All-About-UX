@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { BEFORE_AFTER_PAIRS } from "../../../data/fire/beforeAfter";
-import { useProgress } from "../../../progress/useProgress";
+import { useProgress } from "../../../app/progress/useProgress";
 
 export function BeforeAfter() {
   const [active, setActive] = useState(0);

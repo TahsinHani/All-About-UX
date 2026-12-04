@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 import { BADGES, FRAGMENTS } from "../../data/progress";
-import { useProgress } from "../../progress/useProgress";
+import { useProgress } from "../../app/progress/useProgress";
 import { ElementGlyph } from "../ElementGlyph";
 import { Link } from "../Link";
 import { ScrollLink } from "../ScrollLink";

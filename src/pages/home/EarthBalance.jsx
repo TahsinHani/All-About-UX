@@ -2,7 +2,7 @@ import { EarthGlobe } from "../../components/EarthGlobe";
 import { ElementGlyph } from "../../components/ElementGlyph";
 import { ELEMENTS, ELEMENT_ORDER } from "../../data/elements";
 import { BADGES, FRAGMENTS } from "../../data/progress";
-import { useProgress } from "../../progress/useProgress";
+import { useProgress } from "../../app/progress/useProgress";
 import { Link } from "../../components/Link";
 import { Arrow, Kicker, Meter } from "../../components/ui";
 

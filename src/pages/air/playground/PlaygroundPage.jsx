@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Link } from "../../../components/Link";
-import { useRouter } from "../../../router/useRouter";
+import { useRouter } from "../../../app/router/useRouter";
 import { PLink } from "./components/ui";
 import { DecisionTrap } from "./games/DecisionTrap";
 import { MindReader } from "./games/MindReader";

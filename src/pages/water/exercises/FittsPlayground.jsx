@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { useProgress } from "../../../progress/useProgress";
+import { useProgress } from "../../../app/progress/useProgress";
 import { Field, Meter } from "../../../components/ui";
 
 const START_X = 48; // Centre of the start button, in px from the arena's left edge.

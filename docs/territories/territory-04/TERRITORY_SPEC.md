@@ -219,7 +219,7 @@ Game sessions and the Reference filters live in memory only, as in the artifact.
 | `src/pages/life/wcag/games/`             | Flashcards, NameIt, SortByLevel, WcagMap, Detective, MatchUp, plus `sessions.js` (new-session builders)                       |
 | `src/data/life/wcag/`                    | `criteria.js`, `content.js`, `games.js`                                                                                       |
 | `src/styles/sub-areas/life-wcag.css`               | All styles, scoped under `.wp` with `wp-` classes; imported last in `styles/index.css`                                        |
-| Also changed                             | `router/routes.js` (`WCAG_ROOT`, `isWcagRoute`), `App.jsx` (the lazy page), `pages/life/LifePage.jsx` (the entry button)      |
+| Also changed                             | `app/router/routes.js` (`WCAG_ROOT`, `isWcagRoute`), `app/App.jsx` (the lazy page), `pages/life/LifePage.jsx` (the entry button)      |
 
 ### 5.2 Technique
 

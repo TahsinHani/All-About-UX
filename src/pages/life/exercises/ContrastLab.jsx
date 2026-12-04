@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { CONTRAST_CASES, CONTRAST_LEVELS } from "../../../data/life/contrast";
-import { useProgress } from "../../../progress/useProgress";
+import { useProgress } from "../../../app/progress/useProgress";
 import { contrastRatio, formatRatio, hexToHsl, hslToHex } from "../../../utils/contrast";
 import { Field } from "../../../components/ui";
 

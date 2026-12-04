@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { useProgress } from "../../../progress/useProgress";
+import { useProgress } from "../../../app/progress/useProgress";
 
 const FRUITS = [
   "Apple",

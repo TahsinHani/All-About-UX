@@ -1,6 +1,6 @@
 // UX Psychology Playground: lookups, paths and the small helpers every page shares.
 import { CONCEPTS } from "../../../data/air/playground/content";
-import { PLAYGROUND_ROOT } from "../../../router/routes";
+import { PLAYGROUND_ROOT } from "../../../app/router/routes";
 
 export const BY_ID = Object.fromEntries(CONCEPTS.map((c) => [c.id, c]));
 

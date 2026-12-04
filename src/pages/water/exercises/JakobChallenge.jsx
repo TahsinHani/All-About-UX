@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { useProgress } from "../../../progress/useProgress";
+import { useProgress } from "../../../app/progress/useProgress";
 import { Feedback } from "../../../components/ui";
 
 // Each task names what to do, and which mock element is the right one in each version.

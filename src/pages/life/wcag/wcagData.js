@@ -1,7 +1,7 @@
 // WCAG Playground: the criteria as objects, plus the small helpers every page shares.
 import { CRITERIA_ROWS, GUIDELINE_ROWS } from "../../../data/life/wcag/criteria";
 import { ESSENTIALS, PAGE_TITLES } from "../../../data/life/wcag/content";
-import { WCAG_ROOT } from "../../../router/routes";
+import { WCAG_ROOT } from "../../../app/router/routes";
 
 /** All 86 criteria: id, t(itle), l(evel), v(ersion), s(ummary), u (Understanding slug), p(rinciple), g(uideline). */
 export const CRITERIA = CRITERIA_ROWS.map(([id, t, l, v, s, u]) => ({
