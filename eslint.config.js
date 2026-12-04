@@ -5,7 +5,8 @@ import reactRefresh from "eslint-plugin-react-refresh";
 import { defineConfig, globalIgnores } from "eslint/config";
 
 export default defineConfig([
-  globalIgnores(["dist", "_original-build"]),
+  // .claude and .github hold tool scripts, not site code.
+  globalIgnores(["dist", "_original-build", ".claude", ".github"]),
   {
     files: ["**/*.{js,jsx}"],
     extends: [
