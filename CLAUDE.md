@@ -101,7 +101,9 @@ Save their reports in `reviews/`. Act only on findings the owner approves.
 - Accessibility is a core feature. Keep 48px targets, visible focus (`--focus`), live-region
   announcements, focus management after actions, and `prefers-reduced-motion` support.
 - `_original-build/` is a read-only backup of the old minified build. Never edit or deploy it.
-- Git repository (`main`, GitHub remote `origin`). Commit or push only when asked.
+- Git: work directly on `main`, never on a branch (owner, 2026-12-04). After each meaningful change
+  that passes lint and build, commit and push to `origin/main` without asking. Pushing deploys to
+  GitHub Pages. Never commit `dist/` or files the owner hasn't added (such as untracked drafts).
 
 ## Documentation
 
