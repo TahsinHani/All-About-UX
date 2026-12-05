@@ -14,7 +14,7 @@ export function Arrow({ children = "→" }) {
 export function Kicker({ glyph, size = 22, className = "", children }) {
   return (
     <p className={`kicker ${className}`.trim()}>
-      {glyph && (
+      {glyph && glyph !== "earth" && (
         <>
           <ElementGlyph id={glyph} size={size} />{" "}
         </>
