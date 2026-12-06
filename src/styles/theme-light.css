@@ -328,3 +328,6 @@
 [data-theme="light"] .earth-sec {
   background: radial-gradient(ellipse at 30% 50%, #e8e1cf, var(--earth-900) 65%);
 }
+[data-theme="light"] .map-svg {
+  border: 0;
+}
