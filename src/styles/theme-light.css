@@ -189,7 +189,7 @@
 
 /* ---- Home knowledge map: the SVG draws with fixed dark colours, so re-point them here ---- */
 [data-theme="light"] .km-sea {
-  fill: var(--earth-700);
+  fill: none;
 }
 [data-theme="light"] .km-grid {
   stroke: var(--earth-line);
