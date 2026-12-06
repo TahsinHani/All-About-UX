@@ -187,6 +187,118 @@
   stroke: var(--parchment);
 }
 
+/* ---- Home knowledge map: the SVG draws with fixed dark colours, so re-point them here ---- */
+[data-theme="light"] .km-sea {
+  fill: var(--earth-700);
+}
+[data-theme="light"] .km-grid {
+  stroke: var(--earth-line);
+}
+[data-theme="light"] .km-disc {
+  fill: var(--parchment-dim);
+}
+[data-theme="light"] .km-job {
+  fill: var(--parchment-mute);
+}
+[data-theme="light"] .km-pill {
+  fill: var(--earth-800);
+  stroke: var(--balance);
+  stroke-opacity: 0.8;
+}
+[data-theme="light"] .km-pill-text {
+  fill: var(--balance);
+}
+[data-theme="light"] .km-edge {
+  stroke: var(--parchment-mute);
+}
+[data-theme="light"] .km-edge-lit {
+  stroke: var(--parchment);
+}
+[data-theme="light"] .km-tline {
+  stroke: var(--fire);
+}
+[data-theme="light"] .km-tdot {
+  fill: var(--fire);
+  stroke: var(--earth-800);
+}
+[data-theme="light"] .kn-box {
+  fill: var(--earth-800);
+}
+[data-theme="light"] .kn-label {
+  fill: var(--parchment);
+}
+[data-theme="light"] .kn-label.kn-sel {
+  fill: #fff;
+}
+[data-theme="light"] [data-el="air"].km-panel,
+[data-theme="light"] [data-el="air"].kn-box {
+  stroke: var(--air);
+}
+[data-theme="light"] [data-el="air"].km-panel {
+  fill: var(--air);
+}
+[data-theme="light"] [data-el="air"].kn-box.kn-sel {
+  fill: var(--air);
+}
+[data-theme="light"] [data-el="air"].km-name,
+[data-theme="light"] [data-el="air"].km-spoke-dot {
+  fill: var(--air);
+}
+[data-theme="light"] [data-el="air"].km-spoke {
+  stroke: var(--air);
+}
+[data-theme="light"] [data-el="water"].km-panel,
+[data-theme="light"] [data-el="water"].kn-box {
+  stroke: var(--water);
+}
+[data-theme="light"] [data-el="water"].km-panel {
+  fill: var(--water);
+}
+[data-theme="light"] [data-el="water"].kn-box.kn-sel {
+  fill: var(--water);
+}
+[data-theme="light"] [data-el="water"].km-name,
+[data-theme="light"] [data-el="water"].km-spoke-dot {
+  fill: var(--water);
+}
+[data-theme="light"] [data-el="water"].km-spoke {
+  stroke: var(--water);
+}
+[data-theme="light"] [data-el="fire"].km-panel,
+[data-theme="light"] [data-el="fire"].kn-box {
+  stroke: var(--fire);
+}
+[data-theme="light"] [data-el="fire"].km-panel {
+  fill: var(--fire);
+}
+[data-theme="light"] [data-el="fire"].kn-box.kn-sel {
+  fill: var(--fire);
+}
+[data-theme="light"] [data-el="fire"].km-name,
+[data-theme="light"] [data-el="fire"].km-spoke-dot {
+  fill: var(--fire);
+}
+[data-theme="light"] [data-el="fire"].km-spoke {
+  stroke: var(--fire);
+}
+[data-theme="light"] [data-el="life"].km-panel,
+[data-theme="light"] [data-el="life"].kn-box {
+  stroke: var(--life);
+}
+[data-theme="light"] [data-el="life"].km-panel {
+  fill: var(--life);
+}
+[data-theme="light"] [data-el="life"].kn-box.kn-sel {
+  fill: var(--life);
+}
+[data-theme="light"] [data-el="life"].km-name,
+[data-theme="light"] [data-el="life"].km-spoke-dot {
+  fill: var(--life);
+}
+[data-theme="light"] [data-el="life"].km-spoke {
+  stroke: var(--life);
+}
+
 /* ---- WCAG Playground (Life): the artifact's own light-theme status and principle colours ---- */
 [data-theme="light"] .wp {
   --wp-pass: #17663a;

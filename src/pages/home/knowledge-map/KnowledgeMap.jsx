@@ -271,8 +271,8 @@ export function KnowledgeMap() {
                 <feGaussianBlur stdDeviation="5" />
               </filter>
             </defs>
-            <rect width="1000" height="760" rx="28" fill="url(#km-sea)" />
-            <g fill="none" stroke="#34483d" aria-hidden="true">
+            <rect className="km-sea" width="1000" height="760" rx="28" fill="url(#km-sea)" />
+            <g className="km-grid" fill="none" stroke="#34483d" aria-hidden="true">
               <path d="M0 380H1000M500 0V760" strokeDasharray="2 8" />
             </g>
             {ELEMENT_ORDER.map((id) => {
@@ -291,6 +291,8 @@ export function KnowledgeMap() {
                   }}
                 >
                   <rect
+                    className="km-panel"
+                    data-el={id}
                     x={layout.x}
                     y={layout.y}
                     width="468"
@@ -356,10 +358,13 @@ export function KnowledgeMap() {
                       style={{ fontFamily: "var(--font-display)" }}
                       fontSize="30"
                       fontWeight="600"
+                      className="km-name"
+                      data-el={id}
                       fill={ELEMENT_COLORS[id]}
                     >
                       {ELEMENTS[id].name}
                       <tspan
+                        className="km-disc"
                         style={{ fontFamily: "var(--font-body)" }}
                         fontSize="17"
                         fill="#b9b4a3"
@@ -374,6 +379,7 @@ export function KnowledgeMap() {
                       style={{ fontFamily: "var(--font-body)" }}
                       fontSize="15"
                       fontStyle="italic"
+                      className="km-job"
                       fill="#8f8c7e"
                     >
                       {ELEMENT_JOBS[id]}
@@ -390,13 +396,15 @@ export function KnowledgeMap() {
                   <g key={id}>
                     <path
                       id={`sp-${id}`}
+                      className="km-spoke"
+                      data-el={id}
                       d={spokePath}
                       stroke={ELEMENT_COLORS[id]}
                       strokeOpacity=".35"
                       strokeDasharray="2 7"
                     />
                     {!reduceMotion && (
-                      <circle r="3" fill={ELEMENT_COLORS[id]}>
+                      <circle r="3" className="km-spoke-dot" data-el={id} fill={ELEMENT_COLORS[id]}>
                         <animateMotion
                           dur="3.2s"
                           repeatCount="indefinite"
@@ -436,6 +444,7 @@ export function KnowledgeMap() {
                 <EarthGlobe balance={balance} highlight={focus?.el ?? null} orbit={false} />
               </svg>
               <rect
+                className="km-pill"
                 x="418"
                 y="474"
                 width="164"
@@ -446,6 +455,7 @@ export function KnowledgeMap() {
                 strokeOpacity=".5"
               />
               <text
+                className="km-pill-text"
                 x="500"
                 y="495"
                 textAnchor="middle"
@@ -479,6 +489,7 @@ export function KnowledgeMap() {
                     )}
                     <path
                       d={curvedPath(from, to)}
+                      className={isLit ? "km-edge km-edge-lit" : "km-edge"}
                       stroke={isLit ? "#ece5d3" : "#8f8c7e"}
                       strokeWidth={isLit ? 2.4 : 1.2}
                       opacity={focus ? (isLit ? 1 : 0.06) : idleOpacity}
@@ -502,11 +513,11 @@ export function KnowledgeMap() {
                   <path
                     key={tension.id}
                     d={curvedPath(from, to, -0.18)}
+                    className={`km-tline${reduceMotion ? "" : " km-tension"}`}
                     stroke="#ff8b6b"
                     strokeWidth={isEmphasized ? 3 : 1.5}
                     strokeDasharray="1 9"
                     opacity={isEmphasized ? 1 : 0.12}
-                    className={reduceMotion ? "" : "km-tension"}
                   />
                 );
               })}
@@ -557,6 +568,8 @@ export function KnowledgeMap() {
                     fill="none"
                   />
                   <rect
+                    className={isSelected ? "kn-box kn-sel" : "kn-box"}
+                    data-el={concept.el}
                     x={concept.x - NODE_WIDTH / 2}
                     y={concept.y - NODE_HEIGHT / 2}
                     width={NODE_WIDTH}
@@ -567,6 +580,7 @@ export function KnowledgeMap() {
                     strokeWidth={isSelected ? 2 : 1.2}
                   />
                   <text
+                    className={isSelected ? "kn-label kn-sel" : "kn-label"}
                     x={concept.x}
                     y={concept.y + 6}
                     textAnchor="middle"
@@ -579,6 +593,7 @@ export function KnowledgeMap() {
                   </text>
                   {view === "tensions" && hasTension && (
                     <circle
+                      className="km-tdot"
                       cx={concept.x + NODE_WIDTH / 2 - 2}
                       cy={concept.y - NODE_HEIGHT / 2 + 2}
                       r="6"
