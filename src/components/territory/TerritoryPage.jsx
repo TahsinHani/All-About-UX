@@ -1,4 +1,5 @@
-import { useEffect } from "react";
+import { useContext, useEffect } from "react";
+import { TerritoryExtraContext } from "./TerritoryExtraContext";
 import { BADGES, FRAGMENTS } from "../../data/progress";
 import { useProgress } from "../../app/progress/useProgress";
 import { ElementGlyph } from "../ElementGlyph";
@@ -35,6 +36,8 @@ export function TerritoryPage({
   extraLinks,
 }) {
   const { visit, isDone, ratio } = useProgress();
+  // Empty on the current site; the v2 preview adds its concept cards here.
+  const renderExtra = useContext(TerritoryExtraContext);
   useEffect(() => visit(element), [element, visit]);
 
   const fragments = FRAGMENTS[element];
@@ -89,6 +92,8 @@ export function TerritoryPage({
           ))}
         </ul>
       </nav>
+
+      {renderExtra?.(element)}
 
       <section className="wrap band method" aria-labelledby={`${element}-method-h`}>
         <div>

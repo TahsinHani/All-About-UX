@@ -2,8 +2,8 @@ import { useEffect } from "react";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { AtlasSection } from "../pages/home/AtlasSection";
 import { EarthBalance } from "../pages/home/EarthBalance";
-import { TerritoryList } from "../pages/home/TerritoryList";
 import { Hero } from "./Hero";
+import { Journey } from "./Journey";
 import { Statements } from "./Statements";
 
 export function HomePage() {
@@ -20,7 +20,7 @@ export function HomePage() {
         <EarthBalance />
       </div>
       <div id="territories">
-        <TerritoryList />
+        <Journey />
       </div>
     </>
   );
