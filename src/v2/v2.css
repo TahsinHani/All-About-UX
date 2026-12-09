@@ -651,3 +651,133 @@
   background: var(--accent);
   cursor: pointer;
 }
+
+/* ---- Trade-off stories ---- */
+.v2-story[open] {
+  display: flex;
+  flex-direction: column;
+}
+.v2-story {
+  gap: var(--s-4);
+  width: min(560px, 100%);
+  max-width: 100%;
+  height: min(760px, 100%);
+  max-height: 100%;
+  padding: var(--s-5);
+  border: 1px solid color-mix(in srgb, var(--accent) 55%, var(--earth-line));
+  border-radius: var(--r-lg);
+  background: color-mix(in srgb, var(--accent) 10%, var(--earth-900));
+  color: var(--parchment);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.v2-story::backdrop {
+  background: #000b;
+}
+.v2-bar {
+  display: flex;
+  gap: 6px;
+  flex: none;
+}
+.v2-bar span {
+  flex: 1;
+  height: 5px;
+  border-radius: 999px;
+  background: var(--earth-600);
+  overflow: hidden;
+}
+.v2-bar span.done {
+  background: var(--accent);
+}
+.v2-bar i {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+}
+.v2-bar i.run {
+  transform-origin: left;
+  animation: v2-fill linear both;
+}
+@keyframes v2-fill {
+  from {
+    transform: scaleX(0);
+  }
+}
+.v2-story-top {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+}
+.v2-story-top p {
+  margin: 0 auto 0 0;
+}
+.v2-story h2 {
+  font-size: var(--t-lg);
+}
+.v2-step {
+  flex: 1;
+}
+.v2-big {
+  font-family: var(--font-display);
+  font-size: var(--t-lg);
+  line-height: 1.3;
+}
+.v2-versus {
+  font-weight: 700;
+  color: var(--accent);
+}
+.v2-versus span {
+  color: var(--parchment-mute);
+  font-weight: 400;
+}
+.v2-option {
+  display: block;
+  width: 100%;
+  min-height: 48px;
+  margin-bottom: var(--s-3);
+  padding: 12px 16px;
+  text-align: left;
+  border: 1px solid var(--earth-line);
+  border-radius: var(--r-md);
+  background: var(--earth-800);
+  cursor: pointer;
+}
+.v2-option[aria-pressed="true"] {
+  border-color: var(--accent);
+  border-width: 2px;
+}
+.v2-step:focus {
+  box-shadow: none;
+}
+.v2-more {
+  margin: var(--s-4) 0 0;
+  padding: 0;
+  list-style: none;
+}
+.v2-more a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  color: var(--accent);
+  font-weight: 700;
+}
+.v2-story-nav {
+  display: flex;
+  justify-content: space-between;
+}
+.v2-story-nav button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+@media (width<=600px) {
+  .v2-story {
+    height: 100%;
+    border: 0;
+    border-radius: 0;
+  }
+}
+
+/* The Earth on the map glows brighter with each trade-off resolved. */
+.km-earth {
+  filter: drop-shadow(0 0 calc(var(--resolved, 0) * 28px) var(--balance));
+}

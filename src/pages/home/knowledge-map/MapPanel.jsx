@@ -1,3 +1,4 @@
+import { useContext } from "react";
 import { ElementGlyph } from "../../../components/ElementGlyph";
 import { Link } from "../../../components/Link";
 import { ELEMENTS, ELEMENT_JOBS, ELEMENT_LINKS, ELEMENT_ORDER } from "../../../data/elements";
@@ -7,17 +8,18 @@ import {
   CONNECTIONS,
   PATTERNS,
   TENSIONS,
+  countResolved,
 } from "../../../data/knowledgeMap";
 import { ConceptChip } from "./ConceptChip";
 import { TensionChallenge } from "./TensionChallenge";
+import { TensionViewContext } from "./TensionViewContext";
 import { Arrow, Kicker } from "../../../components/ui";
 
 export function MapPanel({ sel, setSel, answers, setAnswers }) {
+  // Empty on the current site; the v2 preview shows challenges as stories instead.
+  const renderTension = useContext(TensionViewContext);
   if (!sel) {
-    const resolvedCount = TENSIONS.filter(
-      (tension) =>
-        answers[tension.id] !== undefined && tension.options[answers[tension.id]].grade === "best",
-    ).length;
+    const resolvedCount = countResolved(answers);
     return (
       <>
         <Kicker glyph="earth">Reading the map</Kicker>
@@ -147,15 +149,15 @@ export function MapPanel({ sel, setSel, answers, setAnswers }) {
       </>
     );
   }
-  if (sel.kind === "tension")
-    return (
-      <TensionChallenge
-        tension={TENSIONS.find((tension) => tension.id === sel.id)}
-        setSel={setSel}
-        answers={answers}
-        setAnswers={setAnswers}
-      />
-    );
+  if (sel.kind === "tension") {
+    const props = {
+      tension: TENSIONS.find((tension) => tension.id === sel.id),
+      setSel,
+      answers,
+      setAnswers,
+    };
+    return renderTension?.(props) ?? <TensionChallenge {...props} />;
+  }
   const concept = CONCEPTS_BY_ID[sel.id];
   const element = ELEMENTS[concept.el];
   const links = CONNECTIONS.filter((link) => link.a === concept.id || link.b === concept.id);

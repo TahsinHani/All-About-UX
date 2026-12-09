@@ -399,4 +399,8 @@ export const PATTERNS = [
   },
 ];
 
+/** Trade-offs whose saved answer is the best option. */
+export const countResolved = (answers) =>
+  TENSIONS.filter((tension) => tension.options[answers[tension.id]]?.grade === "best").length;
+
 export const CONCEPTS_BY_ID = Object.fromEntries(CONCEPTS.map((concept) => [concept.id, concept]));

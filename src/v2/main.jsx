@@ -3,7 +3,9 @@ import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import { App } from "../app/App";
 import { TerritoryExtraContext } from "../components/territory/TerritoryExtraContext";
+import { TensionViewContext } from "../pages/home/knowledge-map/TensionViewContext";
 import { ConceptStack } from "./ConceptStack";
+import { TensionStory } from "./TensionStory";
 import { Header } from "./Header";
 import { HomePage } from "./HomePage";
 import "../styles/index.css";
@@ -13,7 +15,9 @@ import "./v2.css";
 createRoot(document.getElementById("root")).render(
   <StrictMode>
     <TerritoryExtraContext value={(element) => <ConceptStack element={element} />}>
-      <App Header={Header} Home={HomePage} />
+      <TensionViewContext value={(props) => <TensionStory {...props} />}>
+        <App Header={Header} Home={HomePage} />
+      </TensionViewContext>
     </TerritoryExtraContext>
   </StrictMode>,
 );

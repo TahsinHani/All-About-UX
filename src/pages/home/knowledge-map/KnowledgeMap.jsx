@@ -10,6 +10,7 @@ import {
   CONNECTIONS,
   PATTERNS,
   TENSIONS,
+  countResolved,
 } from "../../../data/knowledgeMap";
 import { usePrefersReducedMotion } from "../../../hooks/usePrefersReducedMotion";
 import { useProgress } from "../../../app/progress/useProgress";
@@ -204,7 +205,8 @@ export function KnowledgeMap() {
             ? `${ELEMENTS[selection.el].name} territory.`
             : "";
   return (
-    <div className="kmap">
+    // --resolved (0 to 1) is unused on the current site; v2 turns it into a glow on the Earth.
+    <div className="kmap" style={{ "--resolved": countResolved(answers) / TENSIONS.length }}>
       <div className="km-bar">
         <div className="km-seg" role="group" aria-label="What the map shows">
           <button aria-pressed={view === "links"} onClick={() => setView("links")}>
