@@ -57,7 +57,8 @@ const PAGES = {
   balance: BalancePage,
 };
 
-function AppShell() {
+// `Header` and `Home` let the v2 preview (src/v2) swap in its own header and home page.
+function AppShell({ Header, Home }) {
   const { route } = useRouter();
   const mainRef = useRef(null);
   const isFirstRender = useRef(true);
@@ -84,14 +85,16 @@ function AppShell() {
         ? WcagPlaygroundPage
         : route.startsWith(PLAYGROUND_ROOT)
           ? PsychologyPlaygroundPage
-          : (PAGES[route] ?? HomePage);
+          : route === "home"
+            ? Home
+            : (PAGES[route] ?? Home);
   const element = routeElement(route);
   return (
     <>
       <ScrollLink className="skip" target="main">
         Skip to content
       </ScrollLink>
-      <SiteHeader />
+      <Header />
       <main
         id="main"
         ref={mainRef}
@@ -111,11 +114,11 @@ function AppShell() {
   );
 }
 
-export function App() {
+export function App({ Header = SiteHeader, Home = HomePage }) {
   return (
     <RouterProvider>
       <ProgressProvider>
-        <AppShell />
+        <AppShell Header={Header} Home={Home} />
       </ProgressProvider>
     </RouterProvider>
   );

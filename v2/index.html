@@ -1,0 +1,60 @@
+<!doctype html>
+<!--
+  Page shell for the v2 preview (/v2/). Not part of the production build.
+  This file only sets up the page. The site itself is built by React:
+  src/v2/main.jsx renders the app into <div id="root"> below.
+-->
+<html lang="en">
+  <head>
+    <!-- Basic page settings -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>All About UX — v2 preview</title>
+    <meta name="robots" content="noindex" />
+
+    <!-- Browser tab icon -->
+    <link rel="icon" type="image/png" href="/src/assets/logo.png" />
+
+    <!-- Search engine description -->
+    <meta
+      name="description"
+      content="All About UX — an explorable atlas of UX psychology, UX laws, usability heuristics and accessibility."
+    />
+
+    <!-- Browser toolbar colour on mobile -->
+    <meta name="theme-color" content="#0f1512" />
+
+    <!-- Colour theme: apply a saved light-theme choice before the first paint (see src/theme/theme.js) -->
+    <script>
+      try {
+        if (localStorage.getItem("aaux.theme.v1") === "light") {
+          document.documentElement.dataset.theme = "light";
+          document.querySelector('meta[name="theme-color"]').content = "#f7f4ec";
+        }
+      } catch (e) {}
+    </script>
+
+    <!-- Fonts: Sora (headings) and Figtree (body text) from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@400..700&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400..700;1,400..700&display=swap"
+    />
+  </head>
+
+  <body>
+    <!-- Shown only if JavaScript is turned off -->
+    <noscript>All About UX is an interactive experience and needs JavaScript enabled.</noscript>
+
+    <!-- React draws the whole site inside this element -->
+    <div id="root"></div>
+
+    <!-- Starts the app (see src/v2/main.jsx) -->
+    <script type="module" src="/src/v2/main.jsx"></script>
+  </body>
+</html>

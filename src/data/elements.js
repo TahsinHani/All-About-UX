@@ -134,6 +134,14 @@ export const ELEMENT_LINKS = [
   },
 ];
 
+/** One-line statements for the full-screen slides on the v2 home page. */
+export const ELEMENT_STATEMENTS = {
+  air: "Psychology explains why people behave as they do.",
+  water: "Laws predict what they’ll do.",
+  fire: "Heuristics let you audit a design.",
+  life: "WCAG sets the floor for who can use it at all.",
+};
+
 export const ELEMENT_JOBS = {
   air: "Why people behave as they do",
   water: "What predicts what they’ll do",
