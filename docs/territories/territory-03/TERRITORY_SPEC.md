@@ -33,8 +33,8 @@ file describes what UX Laws is and how it behaves.
 | `#water/laws/map` and `#water/laws/map/<slug>` | Relationship map, optionally focused on one exhibit |
 | `#water/laws/about` | Sources, how evidence is graded, stats, achievements, data and forgetting progress |
 
-Every page sets its own `document.title`: "<Name> · UX Laws — All About UX". The home page title
-is "UX Laws · Water — All About UX".
+Every page sets its own `document.title`: "<Name> · UX Laws — UX Playground". The home page title
+is "UX Laws · Water — UX Playground".
 
 ### 1.3 Content
 

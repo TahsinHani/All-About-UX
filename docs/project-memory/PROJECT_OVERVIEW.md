@@ -1,4 +1,4 @@
-# Project Overview: All About UX
+# Project Overview: UX Playground
 
 Audit date: 2026-12-03. Everything below was read from the code. Items that could not be
 confirmed from the code are marked **(unconfirmed)**.

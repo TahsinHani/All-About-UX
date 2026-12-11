@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "All About UX — an explorable atlas of UX psychology, UX laws, usability heuristics and accessibility.",
+  "description": "UX Playground — an explorable atlas of UX psychology, UX laws, usability heuristics and accessibility.",
   "scripts": {
     "dev": "vite",
     "dev:v2": "vite --open /v2/",

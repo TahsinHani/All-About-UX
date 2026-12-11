@@ -54,7 +54,7 @@ four disciplines are taught as one connected whole rather than four separate lis
 
 ## Brand Commitments
 
-- Name: All About UX.
+- Name: UX Playground.
 - The element framing (Air, Water, Fire, Life, Earth) and its mapping to disciplines.
 
 ## Evidence on Hand

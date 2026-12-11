@@ -24,14 +24,14 @@ it is.
 
 | Route                                                         | Page                                   | Browser title                                                |
 | ------------------------------------------------------------- | -------------------------------------- | ------------------------------------------------------------ |
-| `#air/playground`                                             | Home                                   | `UX Psychology Playground · Air — All About UX`              |
+| `#air/playground`                                             | Home                                   | `UX Psychology Playground · Air — UX Playground`              |
 | `#air/playground/library`                                     | Library (all 24 concepts)              | same as Home                                                 |
 | `#air/playground/lab`                                         | The Lab (the six playable experiments) | same as Home                                                 |
 | `#air/playground/games`                                       | Games                                  | same as Home                                                 |
 | `#air/playground/mind-reader`, `decision-trap`                | The two games                          | same as Home                                                 |
 | `#air/playground/notebook`                                    | Your Notebook                          | same as Home                                                 |
 | `#air/playground/ethics`                                      | Ethical psychology in UX               | same as Home                                                 |
-| `#air/playground/<concept id>` (e.g. `hick`, `cb`, `gestalt`) | That concept's exhibit page            | `Hick's Law · UX Psychology Playground · Air — All About UX` |
+| `#air/playground/<concept id>` (e.g. `hick`, `cb`, `gestalt`) | That concept's exhibit page            | `Hick's Law · UX Psychology Playground · Air — UX Playground` |
 | `#air/playground/<anything else>`                             | Home, as in the artifact               | same as Home                                                 |
 
 `routes.js` accepts `air/playground` and `air/playground/<lowercase-slug>`. The navigation item a

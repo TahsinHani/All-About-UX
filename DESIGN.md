@@ -1,5 +1,5 @@
 ---
-name: All About UX
+name: UX Playground
 description: An explorable atlas of UX, mapped as elemental territories on dark ground.
 colors:
   deep-soil: "#0c110f"
@@ -111,7 +111,7 @@ components:
     height: "48px"
 ---
 
-# Design System: All About UX
+# Design System: UX Playground
 
 ## Overview
 

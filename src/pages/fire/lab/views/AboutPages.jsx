@@ -59,7 +59,7 @@ export function AboutPage() {
   return (
     <LabHero crumb="About" title="A lab, not a course">
       <p className="lede">
-        The Heuristics Lab is part of the Fire territory of All About UX. It teaches Nielsen’s 10
+        The Heuristics Lab is part of the Fire territory of UX Playground. It teaches Nielsen’s 10
         heuristics by letting you find problems, try fixes and recall the names later.
       </p>
       <p className="hl-soft">

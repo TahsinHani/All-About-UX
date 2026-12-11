@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "generatedAt": "2026-12-04T00:00:00Z",
-  "title": "Design System: All About UX",
+  "title": "Design System: UX Playground",
   "extensions": {
     "colorMeta": {
       "atlas-gold": { "role": "primary", "displayName": "Atlas Gold", "canonical": "#d9c27a", "tonalRamp": ["oklch(15% 0.03 90)", "oklch(26% 0.05 90)", "oklch(37% 0.07 90)", "oklch(48% 0.09 90)", "oklch(60% 0.10 90)", "oklch(72% 0.10 90)", "oklch(83% 0.09 90)", "oklch(95% 0.03 90)"] },

@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-All About UX: a static React 19 + Vite 8 site, an "explorable atlas" of UX psychology (Air),
+UX Playground: a static React 19 + Vite 8 site, an "explorable atlas" of UX psychology (Air),
 UX laws (Water), usability heuristics (Fire), accessibility (Life) and the Earth Balance
 Challenge. No backend; progress lives in `localStorage`. Deployed to GitHub Pages.
 

@@ -66,7 +66,7 @@ export function readWcagPage(route) {
 }
 
 export const wcagTitle = (view) =>
-  `${view === "home" ? "" : `${PAGE_TITLES[view]} · `}WCAG Playground · Life — All About UX`;
+  `${view === "home" ? "" : `${PAGE_TITLES[view]} · `}WCAG Playground · Life — UX Playground`;
 
 // ---- Beginner path and "your next step" ----
 /** Is a Start-here step done? Pages count once seen; the last step once any essential is graded. */

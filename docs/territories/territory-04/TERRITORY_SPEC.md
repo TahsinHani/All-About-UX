@@ -23,8 +23,8 @@ it is.
 
 | Route                                                                      | Page                                        | Browser title                                        |
 | -------------------------------------------------------------------------- | ------------------------------------------- | ---------------------------------------------------- |
-| `#life/wcag`                                                               | Home                                        | `WCAG Playground · Life — All About UX`              |
-| `#life/wcag/start`                                                         | Start here                                  | `Start here · WCAG Playground · Life — All About UX` |
+| `#life/wcag`                                                               | Home                                        | `WCAG Playground · Life — UX Playground`              |
+| `#life/wcag/start`                                                         | Start here                                  | `Start here · WCAG Playground · Life — UX Playground` |
 | `#life/wcag/learn`                                                         | Learn                                       | same pattern                                         |
 | `#life/wcag/practise`                                                      | Practise                                    |                                                      |
 | `#life/wcag/play`                                                          | Play                                        |                                                      |

@@ -30,6 +30,6 @@ export function labTitle(route) {
   const page = labPage(route);
   const name = /^\d\d$/.test(page) ? `${page} ${heuristic(page).name}` : TITLES[page];
   return page === "home"
-    ? "Heuristics Lab · Fire — All About UX"
-    : `${name} · Heuristics Lab — All About UX`;
+    ? "Heuristics Lab · Fire — UX Playground"
+    : `${name} · Heuristics Lab — UX Playground`;
 }

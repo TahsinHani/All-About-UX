@@ -1,4 +1,4 @@
-# All About UX
+# UX Playground
 
 An explorable atlas of UX psychology (Air), UX laws (Water), usability heuristics (Fire) and
 accessibility (Life), brought together in the Earth Balance Challenge. Built with React and Vite.

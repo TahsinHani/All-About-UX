@@ -1,4 +1,4 @@
-# Decision Log: All About UX
+# Decision Log: UX Playground
 
 These are decisions that can be seen in the implementation, recorded at the 2026-12-03 audit.
 Where the code or README gives a reason, it is quoted or paraphrased. Where it gives none, the
@@ -59,3 +59,9 @@ New decisions go at the bottom, with the date, the decision, the reason and wher
 
 - Sora (headings) and Figtree (body) replace Fraunces and Manrope, chosen by the owner from rendered
   options. The other refinement changes tried the same day were reverted at the owner's request.
+
+## 2026-12-11: Renamed to UX Playground
+
+- The site is now "UX Playground" and the GitHub repo is `uxplayground`, chosen by the owner. Storage
+  keys keep the `aaux.` prefix so visitors keep their progress. The logo images (and their alt text)
+  still read "All About UX" until the owner supplies new artwork.

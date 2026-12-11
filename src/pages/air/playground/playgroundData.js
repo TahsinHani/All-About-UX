@@ -27,7 +27,7 @@ export function readPlaygroundPath(route) {
 }
 
 export const playgroundTitle = ({ screen, id }) =>
-  `${screen === "exhibit" ? `${BY_ID[id].n} · ` : ""}UX Psychology Playground · Air — All About UX`;
+  `${screen === "exhibit" ? `${BY_ID[id].n} · ` : ""}UX Psychology Playground · Air — UX Playground`;
 
 /** The main-navigation item a screen belongs to. */
 export const navSection = (screen) =>

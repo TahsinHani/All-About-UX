@@ -35,5 +35,5 @@ function pageName({ page, param }) {
 export function uxLawsTitle(route) {
   const path = readUxLawsPath(route);
   const name = path.page === "home" ? null : pageName(path);
-  return name ? `${name} · UX Laws — All About UX` : "UX Laws · Water — All About UX";
+  return name ? `${name} · UX Laws — UX Playground` : "UX Laws · Water — UX Playground";
 }

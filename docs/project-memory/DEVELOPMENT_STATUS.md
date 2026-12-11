@@ -1,4 +1,4 @@
-# Development Status: All About UX
+# Development Status: UX Playground
 
 Last updated: **2026-12-03**. The status comes from the code plus the owner's confirmation. No
 application files were changed while writing these docs.

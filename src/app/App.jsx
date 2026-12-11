@@ -15,12 +15,12 @@ import { LAB_ROOT, UX_LAWS_ROOT, PLAYGROUND_ROOT, WCAG_ROOT, routeElement } from
 import { useRouter } from "./router/useRouter";
 
 const PAGE_TITLES = {
-  home: "All About UX — Four Elements. One Experience.",
-  air: "Air · UX Psychology — All About UX",
-  water: "Water · UX Laws — All About UX",
-  fire: "Fire · UX Heuristics — All About UX",
-  life: "Life · WCAG Accessibility — All About UX",
-  balance: "Earth Balance Challenge — All About UX",
+  home: "UX Playground — Four Elements. One Experience.",
+  air: "Air · UX Psychology — UX Playground",
+  water: "Water · UX Laws — UX Playground",
+  fire: "Fire · UX Heuristics — UX Playground",
+  life: "Life · WCAG Accessibility — UX Playground",
+  balance: "Earth Balance Challenge — UX Playground",
 };
 
 // Route → page component. Anything unknown falls back to the home page.
